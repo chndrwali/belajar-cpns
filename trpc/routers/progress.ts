@@ -5,6 +5,7 @@ import prisma from "@/lib/prisma";
 import { MATERIALS } from "@/lib/cpns/materials";
 import { CHECKLIST_ITEMS } from "@/lib/cpns/checklist";
 import { PASSING_GRADE, type TryoutResult } from "@/lib/cpns/types";
+import { getTryout, passingGradeFor } from "@/lib/cpns/tryouts";
 
 const MATERIAL_SLUGS = MATERIALS.map((m) => m.slug);
 const CHECKLIST_IDS = CHECKLIST_ITEMS.map((i) => i.id);
@@ -39,7 +40,7 @@ function toTryoutResult(a: {
 }): TryoutResult {
   return {
     id: a.id,
-    tryoutId: a.tryoutId === "2" ? "2" : "1",
+    tryoutId: a.tryoutId === "1" || a.tryoutId === "2" || a.tryoutId === "3" ? a.tryoutId : "1",
     date: a.createdAt.toISOString(),
     twk: a.twk,
     tiu: a.tiu,
@@ -143,7 +144,7 @@ export const progressRouter = createTRPCRouter({
   saveTryoutAttempt: rateLimitedProcedure(RATE_LIMITS.progressSaveTryout.limit)
     .input(
       z.object({
-        tryoutId: z.enum(["1", "2"]),
+        tryoutId: z.enum(["1", "2", "3"]),
         twk: z.number().int().min(0).max(150),
         tiu: z.number().int().min(0).max(175),
         tkp: z.number().int().min(0).max(225),
@@ -164,8 +165,11 @@ export const progressRouter = createTRPCRouter({
         throw new Error("Total skor tidak cocok dengan skor per bagian");
       }
       // Passing grade dihitung server-side, bukan dipercaya dari client.
-      const passed =
-        input.twk >= PASSING_GRADE.twk && input.tiu >= PASSING_GRADE.tiu && input.tkp >= PASSING_GRADE.tkp;
+      // Untuk latihan fokus (Tryout 3) pakai target proporsional dari PG
+      // SKD, sama seperti yang dipakai player di client.
+      const cfg = getTryout(input.tryoutId);
+      const pg = cfg ? passingGradeFor(cfg.questions) : PASSING_GRADE;
+      const passed = input.twk >= pg.twk && input.tiu >= pg.tiu && input.tkp >= pg.tkp;
       const saved = await prisma.tryoutAttempt.create({
         data: {
           userId: ctx.auth.user.id,

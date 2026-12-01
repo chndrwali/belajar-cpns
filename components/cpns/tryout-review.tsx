@@ -5,16 +5,11 @@ import { Check, CheckCircle2, X } from "lucide-react";
 import { PASSING_GRADE, scoreKnowledge, scoreTkp } from "@/lib/cpns/types";
 import type { Question } from "@/lib/cpns/types";
 import { getTryout } from "@/lib/cpns/tryouts";
+import { passingGradeFor, sectionRanges } from "@/lib/cpns/tryouts";
 import { useTRPC } from "@/trpc/client";
 import { useQuery } from "@tanstack/react-query";
 
 const LETTERS = ["A", "B", "C", "D", "E"];
-
-function sectionOf(index: number): { label: string; color: string } {
-  if (index < 30) return { label: "TWK", color: "bg-teal-700" };
-  if (index < 65) return { label: "TIU", color: "bg-amber-800" };
-  return { label: "TKP", color: "bg-blue-700" };
-}
 
 function formatDuration(s: number): string {
   return `${Math.floor(s / 60)} menit ${s % 60} detik`;
@@ -70,6 +65,13 @@ export function TryoutReview({ attemptId }: { attemptId: string }) {
 
   const QUESTIONS = config.questions;
   const answersByIndex = new Map(attempt.answers.map((a) => [a.index, a.chosen]));
+  const RANGES = sectionRanges(QUESTIONS);
+  const PG = passingGradeFor(QUESTIONS);
+  const isDrill = QUESTIONS.length !== 110;
+  const sectionOf = (index: number): { label: string; color: string } => {
+    const r = RANGES.find((g) => index >= g.start && index < g.end);
+    return r ?? { label: "TWK", color: "bg-teal-700" };
+  };
 
   let full = 0;
   let partial = 0;
@@ -115,8 +117,9 @@ export function TryoutReview({ attemptId }: { attemptId: string }) {
           Total skor {attempt.total} · TWK {attempt.twk} · TIU {attempt.tiu} · TKP {attempt.tkp}
         </p>
         <p className="mt-1 text-sm text-white/60">
-          Passing grade acuan 2024 · TWK {PASSING_GRADE.twk}, TIU {PASSING_GRADE.tiu}, TKP{" "}
-          {PASSING_GRADE.tkp}.
+          {isDrill
+            ? `Target proporsional dari passing grade SKD · ${RANGES.map((g) => `${g.label} ${PG[g.key]}`).join(", ")}.`
+            : `Passing grade acuan 2024 · TWK ${PASSING_GRADE.twk}, TIU ${PASSING_GRADE.tiu}, TKP ${PASSING_GRADE.tkp}.`}
         </p>
       </div>
 

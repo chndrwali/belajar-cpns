@@ -14,7 +14,9 @@ export default function TryoutSelectPage() {
         <p className="mt-3 leading-relaxed text-muted-text">
           Dua set soal, format sama persis seperti ujian: 110 soal dalam 100 menit (TWK 30, TIU 35,
           TKP 45). Kerjakan Tryout 1 dulu untuk pemanasan, lalu tantang dirimu dengan Tryout 2 yang
-          lebih susah.
+          lebih susah. Tryout 3 adalah latihan fokus 25 soal materi baru kisi-kisi 2026
+          (KepmenPANRB 674/2026): Integritas, Bela Negara, Penalaran Induktif, Penalaran
+          Analitis, dan Penalaran Matriks.
         </p>
       </Reveal>
       <Stagger className="mt-8 grid gap-4 sm:grid-cols-2">
@@ -32,7 +34,7 @@ export default function TryoutSelectPage() {
               </h2>
               <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-text">{t.subtitle}</p>
               <p className="mt-4 inline-flex items-center gap-2 self-start rounded-md bg-brand px-5 py-2.5 text-sm font-semibold text-white shadow-soft transition group-hover:bg-brand-deep">
-                <Timer className="h-4 w-4" /> Mulai · 100 Menit
+                <Timer className="h-4 w-4" /> Mulai · {t.minutes} Menit
               </p>
             </Link>
           </StaggerItem>

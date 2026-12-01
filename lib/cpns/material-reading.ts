@@ -523,6 +523,120 @@ export const READING_TWK: Record<string, MaterialReading> = {
       "Pedoman ejaan resmi bahasa Indonesia (EYD)",
     ],
   },
+  "twk-integritas": {
+    sections: [
+      {
+        heading: "Integritas Itu Apa, dan Kenapa Ia Jadi Pondasi ASN",
+        body: [
+          "Integritas adalah keselarasan antara ucapan, keyakinan, dan perbuatan. Orang yang berintegritas mengatakan apa yang ia yakini, dan melakukan apa yang ia katakan. Ia tidak punya dua wajah, yaitu satu wajah saat diawasi dan wajah lain saat sendirian. Karena itu integritas sering diuji justru ketika tidak ada yang melihat, misalnya saat kamu bisa saja memalsukan laporan tanpa ketahuan, tetapi memilih untuk tidak melakukannya.",
+          "Bagi ASN, integritas bukan sekadar sifat yang baik, melainkan syarat kerja. ASN mengelola uang negara, melayani masyarakat, dan mengambil keputusan yang memengaruhi hidup banyak orang. Kalau ASN tidak berintegritas, kepercayaan publik runtuh, dan pelayanan menjadi ajang mencari keuntungan pribadi. Karena itu integritas menjadi salah satu hal pertama yang diuji dalam TWK, dan ia akan terus diuji selama kamu menjadi ASN.",
+          "Kabar baiknya, integritas bisa dilatih seperti otot. Ia tumbuh dari kebiasaan kecil yang diulang setiap hari, seperti jujur dalam hal kecil, menepati janji, dan mengakui kesalahan. Semakin sering kamu melatihnya, semakin mudah kamu bersikap jujur saat menghadapi godaan yang lebih besar.",
+        ],
+      },
+      {
+        heading: "Empat Pilar Integritas: Jujur, Bertanggung Jawab, Konsisten, Teguh",
+        body: [
+          "Integritas berdiri di atas empat pilar. Pilar pertama adalah kejujuran, yaitu menyampaikan kebenaran apa adanya, tidak melebih-lebihkan dan tidak menutup-nutupi. Orang yang jujur tidak memalsukan data, tidak memanipulasi laporan, dan tidak berbohong untuk menutupi kesalahan.",
+          "Pilar kedua adalah tanggung jawab, yaitu berani menanggung akibat dari keputusan dan perbuatan sendiri. Orang yang bertanggung jawab tidak menyalahkan orang lain saat terjadi kesalahan, melainkan mengakui dan memperbaikinya. Pilar ketiga adalah konsistensi, yaitu bersikap sama dalam situasi apa pun, baik saat diawasi maupun saat sendirian, baik saat menguntungkan maupun saat merugikan.",
+          "Pilar keempat adalah keteguhan moral, yaitu berani berpegang pada yang benar meski ada tekanan. Tekanan itu bisa datang dari atasan yang menyuruh melanggar aturan, dari rekan kerja yang mengajak curang, atau dari pihak luar yang menawarkan imbalan. Keteguhan moral inilah yang paling sering diuji dalam soal TWK, karena soal biasanya menyajikan situasi di mana berbuat benar terasa sulit dan berbuat salah terasa menguntungkan.",
+        ],
+      },
+      {
+        heading: "Antikorupsi Dimulai dari Diri Sendiri",
+        body: [
+          "Korupsi tidak selalu dimulai dari suap yang besar. Ia sering dimulai dari hal kecil yang dianggap biasa, misalnya menerima uang terima kasih, memalsukan kwitansi kecil, atau memakai fasilitas kantor untuk keperluan pribadi. Sekali hal kecil itu dibiarkan, batas antara yang benar dan yang salah menjadi kabur, dan pelanggaran berikutnya terasa lebih mudah.",
+          "Karena itu antikorupsi dimulai dari diri sendiri, bukan dari slogan. ASN yang berintegritas menolak sejak dari yang kecil, karena ia tahu pelanggaran kecil adalah pintu masuk pelanggaran besar. Ia juga sadar bahwa korupsi merugikan negara dan masyarakat, bukan hanya melanggar aturan. Uang yang dikorupsi adalah uang yang seharusnya menjadi jalan, sekolah, dan layanan kesehatan.",
+          "Dalam soal TWK, sikap antikorupsi biasanya muncul sebagai studi kasus: atasan menyuruh memalsukan laporan, rekan kerja mengajak memotong dana bantuan, atau warga menawarkan uang agar urusannya dipercepat. Jawaban yang benar selalu yang menolak dengan tegas dan berpegang pada aturan, bukan yang mencari jalan tengah atau yang menunda-nunda.",
+        ],
+      },
+      {
+        heading: "Gratifikasi: Pemberian yang Wajib Dilaporkan",
+        body: [
+          "Gratifikasi adalah pemberian dalam bentuk apa pun yang berhubungan dengan jabatan seseorang. Bentuknya bisa uang, barang, diskon, fasilitas, atau layanan gratis. Tidak semua pemberian adalah gratifikasi, tetapi pemberian yang berhubungan dengan jabatan dan berlawanan dengan kewajiban atau tugas penerimanya dianggap suap menurut UU 20/2001 Pasal 12B.",
+          "Contohnya, seorang ASN yang menangani pengadaan menerima parsel mahal dari perusahaan pemenang tender. Meski ia merasa tidak memengaruhi keputusannya, pemberian itu berhubungan dengan jabatannya, dan karena itu masuk kategori gratifikasi yang dianggap suap. Alasan bahwa itu hanya tanda terima kasih tidak menghapus sifatnya, karena hukum melihat hubungannya dengan jabatan, bukan niat pemberinya.",
+          "Gratifikasi yang berhubungan dengan jabatan wajib dilaporkan ke KPK dalam 30 hari kerja sejak diterima. Kewajiban melapor ini melindungi penerimanya: dengan melapor, ia menunjukkan bahwa ia tidak menyembunyikan apa pun dan menyerahkan penilaian kepada lembaga yang berwenang. Dalam soal TWK, jawaban yang benar atas pemberian seperti ini hampir selalu 'melaporkan', bukan 'menerima diam-diam' atau 'menolak tanpa melapor'.",
+        ],
+      },
+      {
+        heading: "Konflik Kepentingan: Saat Kepentingan Pribadi Bertabrakan dengan Tugas",
+        body: [
+          "Konflik kepentingan terjadi ketika kepentingan pribadi seseorang bertentangan dengan tugas jabatannya. Misalnya, seorang ASN yang bertugas menilai tender ternyata memiliki saham di salah satu perusahaan peserta tender. Apa pun keputusannya, ia akan dicurigai memihak, dan kepercayaan pada proses tender menjadi rusak.",
+          "Sikap yang benar dalam konflik kepentingan adalah menghindarinya atau mengungkapkannya. Menghindar berarti menarik diri dari proses pengambilan keputusan yang bersangkutan, misalnya dengan meminta digantikan oleh rekan lain. Mengungkapkan berarti melaporkan situasinya kepada atasan agar ada keputusan yang transparan tentang apa yang harus dilakukan.",
+          "Yang tidak boleh dilakukan adalah menyembunyikan konflik kepentingan sambil tetap mengambil keputusan. Sekalipun keputusannya sebenarnya adil, menyembunyikan konflik kepentingan sudah merusak kepercayaan, karena orang lain tidak bisa memastikan apakah keputusan itu adil atau memihak. Dalam soal TWK, pilihan yang mengungkapkan dan menarik diri selalu lebih baik daripada pilihan yang diam dan melanjutkan.",
+        ],
+      },
+      {
+        heading: "Integritas Sehari-hari dan Cara Soal Mengujinya",
+        body: [
+          "Integritas ASN sehari-hari tampak pada hal-hal yang tampak sepele. Jujur dalam mengisi laporan, tidak memalsukan absensi, tidak memakai kendaraan dinas untuk keperluan pribadi, dan tidak menerima imbalan dari warga yang dilayani adalah contoh-contohnya. Hal-hal ini diatur dalam UU 20/2023 tentang ASN, yang menuntut ASN bekerja dengan integritas dan profesionalisme.",
+          "Integritas juga berarti berani menolak perintah yang melanggar aturan, meski perintah itu datang dari atasan. Menolak dengan sopan dan menjelaskan aturannya adalah sikap yang benar, karena perintah atasan tidak membenarkan pelanggaran. ASN yang berintegritas tahu bahwa yang ia taati pertama-tama adalah aturan dan hukum, bukan orangnya.",
+          "Cara soal menguji integritas biasanya berupa studi kasus dengan pilihan yang tampak sama-sama masuk akal. Kuncinya adalah bertanya pada diri sendiri: pilihan mana yang paling jujur, paling sesuai aturan, dan paling bisa dipertanggungjawabkan kalau semua orang tahu? Pilihan yang memenuhi ketiga pertanyaan itu biasanya adalah jawabannya. Jangan pilih yang paling menguntungkan diri sendiri, dan jangan pilih yang paling aman tetapi membiarkan pelanggaran.",
+        ],
+      },
+    ],
+    sources: [
+      "UU 20/2001 tentang Perubahan atas UU 31/1999 tentang Pemberantasan Tindak Pidana Korupsi, Pasal 12B (gratifikasi)",
+      "UU 20/2023 tentang Aparatur Sipil Negara",
+      "Kode etik dan kode perilaku ASN",
+    ],
+  },
+  "twk-bela-negara": {
+    sections: [
+      {
+        heading: "Bela Negara Itu Kewajiban Semua Warga, Bukan Hanya Tentara",
+        body: [
+          "Banyak orang mengira bela negara hanya urusan tentara. Padahal bela negara adalah sikap dan perilaku warga negara yang dijiwai kecintaannya kepada NKRI, dan kewajiban itu berlaku untuk semua warga negara, apa pun profesinya. Tentara membela negara dengan senjata, tetapi guru membela negara dengan mengajar, dokter dengan mengobati, dan pelajar dengan belajar.",
+          "Kesalahpahaman ini sering muncul dalam soal TWK, yang sengaja memasang pilihan 'bela negara hanya tugas tentara' sebagai jebakan. Jawaban yang benar selalu menegaskan bahwa bela negara adalah kewajiban setiap warga negara, dan bentuknya menyesuaikan profesi dan kemampuan masing-masing.",
+          "Memahami hal ini penting bukan hanya untuk ujian, tetapi juga untuk kehidupanmu sebagai ASN nanti. ASN adalah bagian dari negara, dan setiap pekerjaanmu adalah bagian dari menjaga negara tetap berjalan. Melayani masyarakat dengan baik, menolak paham yang memecah belah, dan menjaga persatuan adalah bela negara yang nyata.",
+        ],
+      },
+      {
+        heading: "Dasar Hukumnya: UUD 1945 dan UU Pertahanan Negara",
+        body: [
+          "Dasar hukum bela negara ada di UUD 1945. Pasal 27 ayat (3) menyatakan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Kata 'berhak dan wajib' penting, karena bela negara bukan hanya kewajiban yang membebani, melainkan juga hak yang dijamin negara.",
+          "Pasal 30 ayat (1) menambahkan bahwa tiap-tiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara. Kedua pasal ini saling menguatkan: Pasal 27 ayat (3) berbicara tentang pembelaan negara secara umum, sedangkan Pasal 30 ayat (1) berbicara tentang pertahanan dan keamanan secara khusus.",
+          "Aturan yang lebih rinci ada dalam UU 3/2002 tentang Pertahanan Negara. Pasal 9 undang-undang ini menjelaskan bentuk-bentuk bela negara, dari pendidikan kewarganegaraan sampai pengabdian sesuai profesi. Dengan membaca kedua sumber ini, kamu sudah memegang dasar hukum yang paling sering diuji dalam soal.",
+        ],
+      },
+      {
+        heading: "Lima Nilai Dasar Bela Negara",
+        body: [
+          "Ada lima nilai dasar bela negara yang perlu kamu hafal, karena soal sering menanyakan salah satunya atau meminta kamu menentukan nilai mana yang ditunjukkan oleh sebuah contoh. Nilai pertama adalah cinta tanah air, yaitu rasa bangga dan sayang pada Indonesia, yang tampak pada sikap menjaga dan memajukan negeri ini.",
+          "Nilai kedua adalah kesadaran berbangsa dan bernegara, yaitu pemahaman bahwa kita adalah bagian dari satu bangsa Indonesia yang hidup dalam satu negara. Nilai ketiga adalah setia pada Pancasila sebagai ideologi negara, yaitu berpegang teguh pada Pancasila dan menolak ideologi lain yang bertentangan dengannya.",
+          "Nilai keempat adalah rela berkorban untuk bangsa dan negara, yaitu kesediaan mengorbankan waktu, tenaga, bahkan kenyamanan demi kepentingan bangsa. Nilai kelima adalah kemampuan awal bela negara, yaitu kesiapan dasar untuk membela negara, misalnya dengan memahami ancaman dan tahu apa yang harus dilakukan saat negara membutuhkan.",
+        ],
+      },
+      {
+        heading: "Empat Bentuk Bela Negara menurut UU 3/2002",
+        body: [
+          "UU 3/2002 Pasal 9 menyebutkan empat bentuk bela negara. Bentuk pertama adalah pendidikan kewarganegaraan, yaitu mempelajari hak dan kewajiban sebagai warga negara, termasuk memahami Pancasila dan UUD 1945. Bentuk kedua adalah pelatihan dasar kemiliteran, yang biasanya diberikan kepada komponen cadangan dan pelajar dalam program tertentu.",
+          "Bentuk ketiga adalah pengabdian sebagai prajurit Tentara Nasional Indonesia, yaitu menjadi anggota TNI secara sukarela dan profesional. Bentuk keempat, yang paling relevan untuk sebagian besar warga, adalah pengabdian sesuai profesi, yaitu membela negara dengan cara bekerja sebaik-baiknya di bidang masing-masing.",
+          "Perhatikan bahwa dari empat bentuk ini, hanya satu yang bersifat militer. Tiga bentuk lainnya bisa dilakukan warga biasa, dan bentuk keempat bahkan wajib dilakukan semua orang yang bekerja. Inilah bukti bahwa bela negara bukan monopoli tentara, melainkan tugas bersama seluruh warga negara.",
+        ],
+      },
+      {
+        heading: "Bela Negara dalam Kehidupan Sehari-hari",
+        body: [
+          "Bela negara sehari-hari tidak selalu tampak heroik. Ia tampak pada hal-hal sederhana seperti membayar pajak tepat waktu, menaati hukum, menjaga kebersihan lingkungan, dan mengikuti kerja bakti di lingkungan tempat tinggal. Hal-hal ini kecil, tetapi bila dilakukan jutaan warga secara bersamaan, dampaknya besar.",
+          "Di era digital, bela negara juga berarti menolak hoaks dan ujaran kebencian yang memecah belah. Menyaring informasi sebelum menyebarkannya adalah bentuk bela negara, karena hoaks yang memecah belah antarsuku dan antaragama adalah ancaman nyata bagi persatuan. Begitu pula dengan sikap menghormati simbol negara, seperti mengikuti upacara bendera dengan khidmat.",
+          "Bela negara juga berarti menolak paham yang mengancam NKRI, seperti separatisme, terorisme, dan radikalisme. Menolak di sini bukan berarti kamu harus berdebat dengan semua orang, melainkan berarti kamu tidak ikut menyebarkan paham itu, tidak membenarkannya, dan melaporkannya bila ia muncul di lingkunganmu. Sikap diam terhadap paham yang memecah belah bukanlah netralitas, melainkan pembiaran.",
+        ],
+      },
+      {
+        heading: "Cara Soal Menguji Bela Negara",
+        body: [
+          "Soal bela negara biasanya keluar dalam dua bentuk. Bentuk pertama menanyakan dasar hukumnya, misalnya pasal berapa yang mengatur bela negara, atau bentuk apa saja yang disebut dalam UU 3/2002. Untuk bentuk ini, kamu harus hafal pasal dan isinya, karena tidak ada cara lain selain mengingatnya.",
+          "Bentuk kedua adalah studi kasus sikap sehari-hari. Misalnya, soal menceritakan seorang pelajar yang menolak mengikuti upacara bendera, atau seorang ASN yang menyebarkan hoaks. Tugasmu adalah menentukan nilai bela negara mana yang dilanggar, atau bentuk bela negara apa yang seharusnya dilakukan.",
+          "Strategi menjawabnya adalah dengan menghafal lima nilai dasar dan empat bentuk bela negara, lalu melatih diri mengaitkan contoh dengan nilai yang tepat. Kalau contohnya tentang pengorbanan, jawabannya hampir pasti 'rela berkorban'. Kalau contohnya tentang bekerja sesuai profesi, jawabannya 'pengabdian sesuai profesi'. Polanya konsisten, dan setelah kamu berlatih beberapa kali, mengaitkan contoh dengan nilai akan terasa alami.",
+        ],
+      },
+    ],
+    sources: [
+      "UUD 1945 Pasal 27 ayat (3) dan Pasal 30 ayat (1) (bela negara)",
+      "UU 3/2002 tentang Pertahanan Negara, Pasal 9 (bentuk bela negara)",
+      "Pembukaan UUD 1945, Pancasila sebagai ideologi negara",
+    ],
+  },
 };
 
 
@@ -742,6 +856,174 @@ export const READING_TIU: Record<string, MaterialReading> = {
       "Pola soal TIU SKD CPNS",
       "Penalaran figural: rotasi, pencerminan, dan pola gambar",
       "Pola pengelompokan bentuk dalam tes kemampuan dasar",
+    ],
+  },
+  "tiu-penalaran-induktif": {
+    sections: [
+      {
+        heading: "Penalaran Induktif: Dari Contoh ke Kesimpulan Umum",
+        body: [
+          "Penalaran induktif adalah cara berpikir yang menarik kesimpulan umum dari sejumlah contoh atau pengamatan yang terpisah. Kamu melihat beberapa hal yang terjadi, lalu menyimpulkan pola umumnya. Misalnya, kamu mengamati sepuluh warung yang buka lebih pagi dan sembilan di antaranya lebih ramai, lalu kamu menyimpulkan bahwa warung yang buka lebih pagi cenderung lebih ramai.",
+          "Cara berpikir ini kamu pakai setiap hari tanpa sadar. Saat kamu menyimpulkan bahwa jalanan akan macet di jam pulang kerja karena tiga hari berturut-turut macet, kamu sedang memakai penalaran induktif. Soal TIU hanya mengambil cara berpikir sehari-hari ini, lalu mengujinya dengan contoh dan pilihan jawaban yang lebih ketat.",
+          "Penalaran induktif adalah headline verbal skill dalam kisi-kisi SKD CPNS per KepmenPANRB 674/2026, yang menggantikan analogi kata sebagai fokus utama. Artinya, soal jenis ini akan sering keluar, dan menguasainya adalah investasi yang sangat menguntungkan.",
+        ],
+      },
+      {
+        heading: "Induktif Memberi Kemungkinan, Bukan Kepastian",
+        body: [
+          "Hal pertama yang harus kamu pahami adalah kesimpulan induktif memberi kemungkinan, bukan kepastian mutlak. Dari sepuluh warung yang buka pagi dan ramai, kamu hanya bisa menyimpulkan bahwa warung yang buka pagi cenderung ramai, bukan bahwa semua warung yang buka pagi pasti ramai. Selalu ada kemungkinan ada warung yang buka pagi tetapi tetap sepi.",
+          "Inilah perbedaan utama dengan silogisme atau penalaran deduktif. Dalam silogisme, kalau premisnya benar, kesimpulannya pasti benar: semua siswa kelas A memakai seragam, Budi siswa kelas A, maka Budi pasti memakai seragam. Dalam induktif, tidak ada kepastian seperti itu, hanya kemungkinan yang makin kuat bila contohnya makin banyak dan makin beragam.",
+          "Perbedaan ini sering diuji langsung dalam soal, yang meminta kamu memilih pernyataan yang paling tepat tentang sifat penalaran induktif. Jawabannya hampir selalu mengandung kata 'kemungkinan' atau 'cenderung', bukan 'pasti' atau 'selalu'. Kalau ada opsi yang memakai kata 'pasti' untuk kesimpulan induktif, opsi itu hampir pasti salah.",
+        ],
+      },
+      {
+        heading: "Generalisasi Kuat: Banyak, Beragam, Tanpa Pengecualian",
+        body: [
+          "Generalisasi yang kuat berdiri di atas tiga syarat. Syarat pertama adalah contohnya banyak. Semakin banyak contoh yang diamati, semakin kecil kemungkinan kesimpulan itu kebetulan. Survei terhadap 500 orang jauh lebih meyakinkan daripada wawancara dengan 5 orang.",
+          "Syarat kedua adalah contohnya beragam. Contoh yang berasal dari banyak tempat, banyak kelompok, dan banyak situasi lebih mewakili keseluruhan daripada contoh yang berasal dari satu tempat saja. Survei di lima kecamatan lebih kuat daripada survei di satu kampung, dan survei terhadap berbagai usia lebih kuat daripada survei terhadap satu kelompok usia.",
+          "Syarat ketiga adalah tidak ada contoh yang bertentangan. Kalau ada satu contoh yang menyangkal kesimpulanmu, kesimpulan itu harus diubah atau dibatasi. Misalnya, kesimpulan 'semua warung yang buka pagi pasti ramai' runtuh begitu ada satu warung yang buka pagi tetapi sepi. Karena itu generalisasi yang kuat biasanya memakai kata yang hati-hati, seperti 'sebagian besar' atau 'cenderung', bukan 'semua' atau 'pasti'.",
+        ],
+      },
+      {
+        heading: "Generalisasi Lemah: Sedikit, Tidak Mewakili, Ada yang Bertentangan",
+        body: [
+          "Generalisasi yang lemah adalah kebalikan dari yang kuat, dan ia lemah karena satu atau lebih syarat di atas tidak terpenuhi. Ciri pertama adalah contohnya sedikit, misalnya menyimpulkan seluruh warga kota dari wawancara dengan tiga orang. Tiga orang tidak bisa mewakili ribuan warga, apa pun jawaban mereka.",
+          "Ciri kedua adalah contohnya tidak mewakili, misalnya menyimpulkan semua siswa di Indonesia dari satu kelas di satu sekolah. Satu kelas tidak mewakili semua sekolah, apalagi semua daerah, karena kondisi tiap sekolah berbeda. Ciri ketiga adalah ada contoh yang bertentangan, misalnya menyimpulkan bahwa semua siswa yang belajar dengan jadwal teratur lulus ujian, padahal ada satu siswa yang belajar teratur tetapi tidak lulus.",
+          "Dalam soal, generalisasi lemah sering disamarkan dengan angka yang terdengar besar atau kata-kata yang meyakinkan. Jangan tertipu oleh angka yang besar saja: tanyakan dari mana contoh itu berasal dan apakah ada yang bertentangan. Generalisasi dari 200 orang di satu tempat bisa lebih lemah daripada generalisasi dari 50 orang di sepuluh tempat, karena keragaman sering lebih penting daripada jumlah.",
+        ],
+      },
+      {
+        heading: "Jebakan Paling Umum: Generalisasi Tergesa-gesa",
+        body: [
+          "Jebakan paling umum dalam penalaran induktif adalah generalisasi tergesa-gesa, yaitu menyimpulkan terlalu cepat dari satu atau dua contoh saja. Kamu bertemu satu orang dari suatu daerah yang tidak ramah, lalu menyimpulkan bahwa semua orang dari daerah itu tidak ramah. Satu contoh tidak cukup untuk menyimpulkan ribuan orang.",
+          "Jebakan ini berbahaya karena terasa alami. Otak kita suka pola yang cepat, dan satu pengalaman yang berkesan sering terasa seperti bukti yang cukup. Dalam soal TIU, jebakan ini biasanya muncul sebagai opsi yang kesimpulannya jauh lebih luas daripada contohnya, misalnya dari satu warung yang ramai di pagi hari disimpulkan bahwa semua warung harus buka pagi.",
+          "Cara menghindarinya adalah dengan selalu membandingkan luas kesimpulan dengan luas contohnya. Kalau contohnya hanya dari satu tempat, kesimpulannya tidak boleh tentang semua tempat. Kalau contohnya hanya tiga orang, kesimpulannya tidak boleh tentang seluruh warga. Aturan sederhananya: kesimpulan tidak boleh lebih luas daripada data yang mendukungnya.",
+        ],
+      },
+      {
+        heading: "Strategi Menjawab Soal Penalaran Induktif",
+        body: [
+          "Strategi menjawab soal induktif dimulai dengan membaca contohnya dengan teliti, lalu bertanya: berapa banyak contohnya, dari mana saja contoh itu berasal, dan apakah ada contoh yang bertentangan. Tiga pertanyaan ini adalah alat pemeriksamu, dan jawaban atas ketiganya akan menunjukkan generalisasi mana yang paling kuat.",
+          "Setelah itu, bandingkan semua opsi dan buang yang paling lemah dulu. Buang opsi yang kesimpulannya bertentangan dengan data, buang opsi yang menyimpulkan terlalu luas dari contoh yang sedikit, dan buang opsi yang memakai kata 'pasti' atau 'selalu' untuk kesimpulan induktif. Biasanya setelah membuang tiga opsi, tinggal dua, dan yang lebih kuat akan terlihat jelas.",
+          "Terakhir, perhatikan kata-kata dalam opsi. Kata 'kemungkinan besar', 'cenderung', dan 'sebagian besar' adalah tanda generalisasi yang hati-hati dan biasanya benar. Kata 'semua', 'pasti', dan 'tidak pernah' adalah tanda kesimpulan yang terlalu berani dan biasanya salah. Pola kata ini konsisten, dan setelah kamu memahaminya, soal induktif menjadi salah satu bagian TIU yang paling mudah ditebak.",
+        ],
+      },
+    ],
+    sources: [
+      "KepmenPANRB 674/2026 tentang kisi-kisi SKD CPNS (penalaran induktif sebagai headline verbal skill)",
+      "Pola soal TIU SKD CPNS",
+    ],
+  },
+  "tiu-analitis": {
+    sections: [
+      {
+        heading: "Penalaran Analitis: Mengurai yang Rumit Menjadi Sederhana",
+        body: [
+          "Penalaran analitis adalah kemampuan mengurai informasi yang kompleks menjadi bagian-bagian yang bisa diuji satu demi satu. Soal analitis tidak meminta kamu menghafal apa pun, melainkan meminta kamu berpikir dengan rapi di tengah informasi yang banyak. Kamu diberi beberapa orang, beberapa syarat, dan beberapa kemungkinan, lalu diminta menentukan susunan yang benar.",
+          "Bayangkan kamu diberi teka-teki tentang lima orang yang antre. Ada yang di depan, ada yang di belakang, ada yang di tengah, dan kamu harus menentukan siapa di posisi ketiga. Tidak ada rumus untuk ini, yang ada hanya cara berpikir yang sistematis. Itulah penalaran analitis.",
+          "Kabar baiknya, soal analitis adalah soal yang paling bisa dilatih. Tidak seperti kosakata yang harus dihafal kata demi kata, kemampuan analitis tumbuh dari kebiasaan menulis syarat dengan rapi dan menguji opsi satu demi satu. Semakin sering kamu berlatih, semakin cepat matamu menangkap syarat yang paling penting.",
+        ],
+      },
+      {
+        heading: "Tipe Soal yang Paling Sering Keluar",
+        body: [
+          "Ada empat tipe soal analitis yang paling sering keluar. Tipe pertama adalah urutan antrean, yaitu menentukan posisi orang atau benda dalam sebuah barisan berdasarkan petunjuk 'di depan', 'di belakang', 'tepat di depan', dan 'tepat di belakang'.",
+          "Tipe kedua adalah posisi duduk, yaitu menentukan siapa duduk di mana dalam sebuah barisan kursi atau meja, berdasarkan petunjuk 'di ujung', 'di tengah', dan 'di sebelah'. Tipe ketiga adalah jadwal, yaitu menentukan siapa bertugas pada hari apa, berdasarkan petunjuk hari dan urutan. Tipe keempat adalah siapa mengerjakan apa, yaitu memasangkan orang dengan tugas berdasarkan petunjuk 'tidak mengerjakan ini' dan 'mengerjakan itu'.",
+          "Keempat tipe ini sebenarnya memakai cara kerja yang sama: tulis syaratnya, cari yang paling mengikat, lalu uji opsinya. Kalau kamu menguasai cara kerjanya, tipe soal apa pun akan terasa mirip. Jangan menghafal contoh soal, tetapi latihlah cara kerjanya sampai menjadi kebiasaan.",
+        ],
+      },
+      {
+        heading: "Langkah Pertama: Tulis Syaratnya, Jangan Dihafal di Kepala",
+        body: [
+          "Langkah pertama adalah menulis semua syarat dalam bentuk yang ringkas. Untuk soal antrean dan posisi duduk, gambarlah garis dengan kotak-kotak kosong sebanyak orangnya, lalu isi kotak itu sedikit demi sedikit. Untuk soal jadwal, buatlah tabel hari dan nama. Untuk soal siapa mengerjakan apa, buatlah tabel orang dan tugas, lalu coret yang tidak mungkin.",
+          "Menulis syarat bukan buang-buang waktu, melainkan cara tercepat untuk berpikir. Syarat soal analitis sering lebih dari tiga, dan tidak ada orang yang bisa mengingat semuanya sekaligus dengan akurat. Begitu kamu menulisnya, beban ingatanmu berkurang dan kamu bisa fokus pada penalaran, bukan pada mengingat.",
+          "Satu kesalahan yang sering dilakukan adalah langsung menebak jawaban sebelum semua syarat ditulis. Tebakan seperti ini biasanya hanya memakai satu atau dua syarat, dan mengabaikan sisanya. Hasilnya, jawaban yang terasa benar ternyata melanggar syarat ketiga atau keempat yang tidak sempat dibaca. Tulis dulu, baru pikirkan jawabannya.",
+        ],
+      },
+      {
+        heading: "Cari Syarat yang Paling Mengikat",
+        body: [
+          "Setelah semua syarat ditulis, cari syarat yang paling mengikat. Syarat yang paling mengikat adalah syarat yang paling banyak membatasi kemungkinan, misalnya 'paling depan', 'paling belakang', 'tepat di sebelah', atau 'tidak mengerjakan ini dan itu'. Syarat seperti ini langsung menentukan satu posisi atau langsung mencoret banyak kemungkinan.",
+          "Contohnya, dalam soal posisi duduk, syarat 'duduk di ujung kanan' langsung mengisi satu kotak dan tidak bisa diganggu gugat. Dalam soal siapa mengerjakan apa, syarat 'tidak memasak dan tidak mencuci' langsung membatasi seseorang hanya pada dua tugas. Mulailah dari syarat seperti ini, karena ia mempersempit ruang gerak dengan cepat.",
+          "Sebaliknya, syarat yang longgar seperti 'berada di belakang' tanpa kata 'tepat' memberi banyak kemungkinan dan sebaiknya dipakai belakangan. Urutan kerja yang benar adalah: isi dulu yang pasti, lalu gunakan syarat yang longgar untuk mengisi sisanya. Dengan cara ini, susunan yang benar akan terbentuk sendiri sedikit demi sedikit.",
+        ],
+      },
+      {
+        heading: "Uji Tiap Opsi dengan Semua Syarat",
+        body: [
+          "Setelah susunan mulai terbentuk, uji tiap opsi dengan semua syarat. Jawaban benar adalah satu-satunya opsi yang tidak melanggar satu pun syarat. Kalau sebuah opsi melanggar satu syarat saja, opsi itu salah, apa pun bagusnya ia terlihat.",
+          "Cara menguji yang paling cepat adalah dengan memeriksa opsi yang paling mudah dibuang dulu. Misalnya, kalau soalnya menanyakan siapa di posisi ketiga dan salah satu opsi adalah orang yang sudah pasti di posisi pertama, opsi itu langsung bisa dibuang. Dengan membuang opsi yang jelas salah, pilihanmu menyempit dan jawaban yang benar makin terlihat.",
+          "Hati-hati dengan opsi yang memenuhi sebagian besar syarat tetapi melanggar satu syarat kecil. Opsi seperti ini sengaja dipasang untuk menjebak orang yang hanya memeriksa sebagian syarat. Karena itu, setelah tinggal satu opsi, sempatkan untuk memeriksa sekali lagi apakah opsi itu benar-benar memenuhi semua syarat, bukan hanya sebagian. Pemeriksaan terakhir ini hanya butuh beberapa detik, tetapi sering menyelamatkan jawabanmu.",
+        ],
+      },
+      {
+        heading: "Latihan Terarah dan Manajemen Waktu",
+        body: [
+          "Latihan analitis paling efektif bila dilakukan dengan menulis di kertas dan memakai timer. Mulailah dengan target yang longgar, misalnya tiga menit per soal, lalu turunkan perlahan menjadi dua menit. Tujuanmu bukan hanya menemukan jawaban yang benar, tetapi menemukan jawaban yang benar dengan cara yang cepat dan rapi.",
+          "Saat berlatih, jangan hanya memeriksa apakah jawabanmu benar atau salah. Periksa juga caramu sampai ke jawaban itu: apakah kamu menulis semua syarat, apakah kamu memulai dari syarat yang paling mengikat, dan apakah kamu menguji semua opsi. Cara yang rapi akan membawamu ke jawaban yang benar secara konsisten, sedangkan cara yang berantakan hanya akan benar secara kebetulan.",
+          "Kalau ada soal yang tidak kunjung selesai setelah dua menit, lewati dulu dan kerjakan soal lain. Sering kali, setelah otakmu beristirahat sejenak dari soal itu, susunannya justru terlihat saat kamu kembali. Satu soal analitis yang macet bisa memakan waktu tiga soal lain yang sebenarnya bisa kamu jawab, dan itu adalah kerugian yang tidak perlu.",
+        ],
+      },
+    ],
+    sources: [
+      "KepmenPANRB 674/2026 tentang kisi-kisi SKD CPNS",
+      "Pola soal TIU SKD CPNS",
+    ],
+  },
+  "tiu-penalaran-matriks": {
+    sections: [
+      {
+        heading: "Penalaran Matriks: Membaca Pola di Dalam Grid",
+        body: [
+          "Penalaran matriks adalah kemampuan menemukan aturan yang berlaku di dalam sebuah grid, lalu menentukan bagian yang hilang. Grid itu biasanya berukuran tiga kali tiga, berisi angka atau simbol, dan satu kotaknya kosong. Tugasmu adalah menemukan aturan yang menghubungkan angka-angka itu, lalu menghitung isi kotak yang kosong.",
+          "Soal matriks adalah sepupu dekat soal deret angka, hanya saja polanya tersebar dalam dua arah sekaligus, yaitu baris dan kolom. Kalau dalam deret kamu hanya melihat ke kanan, dalam matriks kamu harus melihat ke kanan sekaligus ke bawah. Itulah yang membuatnya terasa lebih sulit, padahal aturannya sering sama sederhananya.",
+          "Karena tryout ini berbasis teks, matriks ditulis sebagai grid angka atau simbol dengan aturan yang bisa dijelaskan dengan kata-kata. Cara ini mengikuti cara soal figural yang sudah ada, yaitu pola digambarkan dengan deskripsi teks yang presisi. Jadi, latihlah imajinasi spasialmu dengan membayangkan grid itu di atas kertas.",
+        ],
+      },
+      {
+        heading: "Tiga Arah yang Wajib Diperiksa: Baris, Kolom, Diagonal",
+        body: [
+          "Dalam matriks, selalu ada tiga arah yang wajib diperiksa: baris dari kiri ke kanan, kolom dari atas ke bawah, dan diagonal dari sudut ke sudut. Aturan bisa bersembunyi di salah satu dari ketiganya, dan kamu tidak akan menemukannya kalau hanya memeriksa satu arah.",
+          "Mulailah dengan baris, karena baris adalah arah yang paling mudah dibaca. Periksa apakah angka dalam satu baris dijumlahkan, dikalikan, atau membentuk kelipatan. Kalau tidak ada pola di baris, pindah ke kolom, lalu ke diagonal. Jangan terpaku pada satu arah, karena aturan yang benar bisa berada di arah yang belum kamu periksa.",
+          "Diagonal sering dilupakan, padahal ia bisa menjadi kunci. Misalnya, angka-angka pada diagonal utama bisa membentuk pola naik atau turun yang teratur, sementara baris dan kolomnya tampak acak. Karena itu, biasakan memeriksa diagonal setiap kali baris dan kolom tidak memberikan jawaban.",
+        ],
+      },
+      {
+        heading: "Pola Angka yang Paling Sering Keluar",
+        body: [
+          "Pola angka yang paling sering keluar dalam matriks ada empat. Pola pertama adalah penjumlahan, yaitu angka ketiga dalam satu baris adalah hasil penjumlahan dua angka sebelumnya, misalnya 4, 7, dan 11, karena 4 ditambah 7 sama dengan 11. Pola kedua adalah perkalian, yaitu angka ketiga adalah hasil perkalian dua angka sebelumnya, misalnya 3, 2, dan 6, karena 3 dikali 2 sama dengan 6.",
+          "Pola ketiga adalah kelipatan, yaitu setiap baris adalah kelipatan dari angka pertamanya, misalnya baris 2, 4, 6 adalah kelipatan 2, dan baris 3, 6, 9 adalah kelipatan 3. Pola keempat adalah jumlah yang tetap, yaitu setiap baris dan kolom dijumlahkan menghasilkan angka yang sama, misalnya semua baris berjumlah 15.",
+          "Selain empat pola ini, ada juga pola selisih yang tetap dan pola bergantian, tetapi keempat pola di atas sudah mencakup sebagian besar soal matriks yang keluar. Kalau kamu menguasai keempatnya, kamu sudah memegang kunci untuk sebagian besar soal.",
+        ],
+      },
+      {
+        heading: "Cara Kerja: Cari Baris yang Lengkap Dulu",
+        body: [
+          "Cara kerja yang paling efektif adalah mencari dulu baris atau kolom yang lengkap, lalu menemukan aturannya di sana. Baris yang lengkap adalah baris yang tidak punya kotak kosong, sehingga semua angkanya bisa kamu lihat dan hubungannya bisa kamu uji.",
+          "Misalnya, kamu melihat baris 2, 4, 6 dan baris 3, 6, 9, lalu kamu menyadari bahwa baris pertama adalah kelipatan 2 dan baris kedua adalah kelipatan 3. Dari situ, baris ketiga yang berbunyi 4, 8, dan kotak kosong pasti kelipatan 4, sehingga kotak kosongnya adalah 12. Aturan ditemukan dari baris yang lengkap, lalu diterapkan ke baris yang tidak lengkap.",
+          "Kalau tidak ada baris yang lengkap, cari kolom yang lengkap, karena kolom bisa memberimu aturan yang sama. Prinsipnya sama: temukan aturan di tempat yang datanya lengkap, lalu pakai aturan itu di tempat yang datanya belum lengkap.",
+        ],
+      },
+      {
+        heading: "Kalau Aturanmu Gagal di Baris Lain, Buang Aturan Itu",
+        body: [
+          "Aturan yang benar harus berlaku di semua baris dan semua kolom, bukan hanya di satu tempat. Karena itu, setelah kamu menemukan aturan dari satu baris, ujilah aturan itu di baris atau kolom lain. Kalau aturan itu cocok di mana-mana, aturan itu benar. Kalau aturan itu gagal di satu tempat saja, aturan itu salah, apa pun meyakinkannya ia di tempat pertama.",
+          "Contohnya, kamu menduga aturannya adalah penjumlahan, karena di baris pertama 4 ditambah 7 sama dengan 11. Lalu kamu mengujinya di baris kedua: 5 ditambah 8 sama dengan 13, dan ternyata angka ketiganya memang 13. Aturanmu lolos ujian pertama. Uji lagi di kolom: kolom pertama 4, 5, 6 bertambah 1 setiap baris, dan kolom ketiga 11, 13, 15 juga bertambah 2 setiap baris. Semakin banyak tempat yang cocok, semakin yakin kamu bahwa aturanmu benar.",
+          "Jangan jatuh cinta pada aturan pertamamu. Banyak orang menemukan satu aturan yang cocok di satu baris, lalu langsung memilih jawaban tanpa mengujinya di tempat lain. Padahal, aturan yang benar adalah aturan yang konsisten di seluruh grid. Kalau aturannya gagal di satu tempat, buang aturan itu dan cari aturan lain, karena jawaban yang benar tidak akan melanggar aturannya sendiri.",
+        ],
+      },
+      {
+        heading: "Strategi Menjawab dan Manajemen Waktu",
+        body: [
+          "Strategi menjawab soal matriks dimulai dengan memeriksa pola yang paling sederhana dulu. Periksa penjumlahan, lalu perkalian, lalu kelipatan, lalu jumlah yang tetap. Urutan ini penting, karena pola yang sederhana adalah pola yang paling sering keluar, dan memeriksa dari yang sederhana menghemat waktumu.",
+          "Kalau keempat pola itu tidak cocok, barulah periksa pola yang lebih rumit, seperti selisih yang membesar atau pola yang bergantian. Jangan langsung mencari pola yang rumit, karena soal matriks dirancang agar aturannya bisa ditemukan dalam waktu yang wajar, bukan untuk menguji apakah kamu bisa menemukan pola yang mustahil.",
+          "Latihlah soal matriks dengan timer, seperti bagian TIU lainnya, dengan target sekitar satu sampai dua menit per soal. Kalau polanya tidak ketemu setelah satu menit, lewati dulu dan kerjakan soal lain, karena sering kali polanya justru terlihat setelah kamu kembali dengan mata yang segar. Satu soal matriks yang macet tidak boleh memakan waktu tiga soal lain yang sebenarnya bisa kamu jawab.",
+        ],
+      },
+    ],
+    sources: [
+      "KepmenPANRB 674/2026 tentang kisi-kisi SKD CPNS",
+      "Pola soal TIU SKD CPNS",
     ],
   },
 };

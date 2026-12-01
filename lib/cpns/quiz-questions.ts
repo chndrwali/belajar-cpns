@@ -2800,5 +2800,355 @@ export const QUIZ_QUESTIONS: Question[] = [
       5,
       2
     ]
+  },
+  {
+    "id": "twk-integritas-q1",
+    "section": "twk",
+    "question": "Menurut UU 20/2001 Pasal 12B, gratifikasi yang diterima pegawai negeri dianggap suap apabila ...",
+    "options": [
+      "Pemberiannya dilakukan secara diam-diam tanpa saksi",
+      "Berhubungan dengan jabatannya dan berlawanan dengan kewajiban atau tugasnya",
+      "Nilainya lebih dari Rp10.000.000,00",
+      "Diberikan setelah tugas selesai dikerjakan",
+      "Diberikan oleh kerabat dekat penerima"
+    ],
+    "answer": 1,
+    "explanation": "UU 20/2001 Pasal 12B: gratifikasi kepada pegawai negeri dianggap suap bila berhubungan dengan jabatannya dan berlawanan dengan kewajiban atau tugasnya."
+  },
+  {
+    "id": "twk-integritas-q2",
+    "section": "twk",
+    "question": "Gratifikasi yang berhubungan dengan jabatan wajib dilaporkan kepada KPK dalam waktu ...",
+    "options": [
+      "7 hari kerja",
+      "14 hari kerja",
+      "30 hari kerja",
+      "60 hari kerja",
+      "90 hari kerja"
+    ],
+    "answer": 2,
+    "explanation": "Gratifikasi yang berhubungan dengan jabatan wajib dilaporkan ke KPK dalam 30 hari kerja sejak diterima."
+  },
+  {
+    "id": "twk-integritas-q3",
+    "section": "twk",
+    "question": "Seorang ASN menolak parsel dari rekanan proyek dan melaporkannya ke KPK. Sikap itu menunjukkan nilai ...",
+    "options": [
+      "Loyalitas pada atasan",
+      "Integritas",
+      "Disiplin waktu",
+      "Kerja sama tim",
+      "Inovasi"
+    ],
+    "answer": 1,
+    "explanation": "Menolak gratifikasi dan melaporkannya adalah wujud integritas: jujur dan berpegang pada aturan meski ada godaan."
+  },
+  {
+    "id": "twk-integritas-q4",
+    "section": "twk",
+    "question": "Integritas seorang ASN paling tepat diartikan sebagai ...",
+    "options": [
+      "Kemampuan bekerja cepat di bawah tekanan",
+      "Keselarasan antara ucapan, keyakinan, dan perbuatan, serta kejujuran meski tidak diawasi",
+      "Kepatuhan mutlak pada perintah atasan",
+      "Kemampuan membangun jaringan yang luas",
+      "Keahlian teknis di bidang tugasnya"
+    ],
+    "answer": 1,
+    "explanation": "Integritas adalah keselarasan antara ucapan, keyakinan, dan perbuatan. Orang berintegritas jujur meski tidak ada yang mengawasi."
+  },
+  {
+    "id": "twk-integritas-q5",
+    "section": "twk",
+    "question": "Seorang ASN diminta atasannya memalsukan laporan keuangan. Ia menolak dengan sopan dan menjelaskan bahwa laporan harus sesuai fakta. Sikap itu menunjukkan ...",
+    "options": [
+      "Ketidakloyalan pada atasan",
+      "Integritas dan keteguhan moral",
+      "Kurang fleksibel dalam bekerja",
+      "Tidak memahami perintah atasan",
+      "Sikap yang merugikan instansi"
+    ],
+    "answer": 1,
+    "explanation": "Menolak perintah yang melanggar aturan dengan sopan adalah wujud integritas dan keteguhan moral, karena yang ditaati pertama-tama adalah aturan dan hukum."
+  },
+  {
+    "id": "twk-bela-negara-q1",
+    "section": "twk",
+    "question": "Menurut UUD 1945 Pasal 30 ayat (1), tiap-tiap warga negara berhak dan wajib ikut serta dalam ...",
+    "options": [
+      "Usaha pertahanan dan keamanan negara",
+      "Pemilihan umum",
+      "Pembayaran pajak",
+      "Pendidikan dasar",
+      "Musyawarah desa"
+    ],
+    "answer": 0,
+    "explanation": "UUD 1945 Pasal 30 ayat (1): tiap-tiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara."
+  },
+  {
+    "id": "twk-bela-negara-q2",
+    "section": "twk",
+    "question": "Lima nilai dasar bela negara meliputi berikut ini, kecuali ...",
+    "options": [
+      "Cinta tanah air",
+      "Kesadaran berbangsa dan bernegara",
+      "Setia pada Pancasila sebagai ideologi negara",
+      "Rela berkorban untuk bangsa dan negara",
+      "Mengutamakan kepentingan pribadi di atas kepentingan bangsa"
+    ],
+    "answer": 4,
+    "explanation": "Lima nilai dasar bela negara adalah cinta tanah air, kesadaran berbangsa dan bernegara, setia pada Pancasila sebagai ideologi negara, rela berkorban untuk bangsa dan negara, dan kemampuan awal bela negara."
+  },
+  {
+    "id": "twk-bela-negara-q3",
+    "section": "twk",
+    "question": "Menurut UU 3/2002 tentang Pertahanan Negara Pasal 9, berikut ini yang termasuk bentuk bela negara adalah ...",
+    "options": [
+      "Pendidikan kewarganegaraan",
+      "Pelatihan dasar kemiliteran",
+      "Pengabdian sebagai prajurit TNI",
+      "Pengabdian sesuai profesi",
+      "Semua jawaban di atas benar"
+    ],
+    "answer": 4,
+    "explanation": "UU 3/2002 Pasal 9: bentuk bela negara meliputi pendidikan kewarganegaraan, pelatihan dasar kemiliteran, pengabdian sebagai prajurit TNI, dan pengabdian sesuai profesi."
+  },
+  {
+    "id": "twk-bela-negara-q4",
+    "section": "twk",
+    "question": "Seorang guru mengajar dengan sungguh-sungguh di daerah terpencil meski fasilitas terbatas. Sikap itu adalah wujud bela negara dalam bentuk ...",
+    "options": [
+      "Pelatihan dasar kemiliteran",
+      "Pengabdian sesuai profesi",
+      "Pengabdian sebagai prajurit TNI",
+      "Pendidikan kewarganegaraan",
+      "Wajib militer"
+    ],
+    "answer": 1,
+    "explanation": "Guru yang mengajar dengan baik sedang membela negara sesuai profesinya, salah satu bentuk bela negara menurut UU 3/2002 Pasal 9."
+  },
+  {
+    "id": "twk-bela-negara-q5",
+    "section": "twk",
+    "question": "Berikut ini yang bukan contoh bela negara oleh warga biasa adalah ...",
+    "options": [
+      "Membayar pajak tepat waktu",
+      "Menolak hoaks yang memecah belah",
+      "Menjadi tentara cadangan",
+      "Mengabaikan aturan lalu lintas",
+      "Mengikuti kerja bakti di lingkungan"
+    ],
+    "answer": 3,
+    "explanation": "Membayar pajak, menolak hoaks, dan kerja bakti adalah bela negara sehari-hari, sedangkan mengabaikan aturan lalu lintas bertentangan dengan kewajiban warga negara."
+  },
+  {
+    "id": "tiu-penalaran-induktif-q1",
+    "section": "tiu",
+    "question": "Penalaran induktif adalah cara berpikir yang ...",
+    "options": [
+      "Menarik kesimpulan umum dari sejumlah contoh atau pengamatan",
+      "Menarik kesimpulan pasti dari premis umum",
+      "Membuktikan rumus matematika",
+      "Menghafal definisi dari buku",
+      "Menghitung dengan cepat"
+    ],
+    "answer": 0,
+    "explanation": "Penalaran induktif menarik kesimpulan umum dari sejumlah contoh atau pengamatan yang terpisah."
+  },
+  {
+    "id": "tiu-penalaran-induktif-q2",
+    "section": "tiu",
+    "question": "Berikut ini generalisasi yang paling kuat adalah ...",
+    "options": [
+      "Semua siswa di sekolah itu rajin, karena dua siswa yang diwawancarai rajin",
+      "Sebagian besar siswa di sekolah itu rajin, karena 200 dari 250 siswa yang disurvei secara acak rajin",
+      "Semua siswa di Indonesia rajin, karena satu kelas di satu sekolah rajin",
+      "Semua siswa di sekolah itu rajin, karena satu siswa rajin",
+      "Siswa yang rajin pasti kaya, karena satu siswa rajin berasal dari keluarga kaya"
+    ],
+    "answer": 1,
+    "explanation": "Generalisasi ini didukung contoh yang banyak (200 dari 250), dipilih secara acak, dan kesimpulannya hati-hati (sebagian besar). Pilihan lain memakai contoh yang sedikit atau menyimpulkan terlalu luas."
+  },
+  {
+    "id": "tiu-penalaran-induktif-q3",
+    "section": "tiu",
+    "question": "Diamati: 8 dari 10 warung yang buka lebih pagi mendapat pelanggan lebih banyak. Kesimpulan yang paling tepat adalah ...",
+    "options": [
+      "Semua warung yang buka pagi pasti ramai",
+      "Kemungkinan besar warung yang buka lebih pagi cenderung mendapat pelanggan lebih banyak",
+      "Warung yang buka siang pasti sepi",
+      "Pelanggan hanya datang ke warung yang buka pagi",
+      "Jam buka tidak berpengaruh pada jumlah pelanggan"
+    ],
+    "answer": 1,
+    "explanation": "Penalaran induktif memberi kemungkinan, bukan kepastian mutlak, sehingga kesimpulan yang tepat memakai kata 'kemungkinan besar' dan 'cenderung'."
+  },
+  {
+    "id": "tiu-penalaran-induktif-q4",
+    "section": "tiu",
+    "question": "Generalisasi berikut ini yang paling lemah adalah ...",
+    "options": [
+      "Dari 500 responden yang dipilih acak, 80 persen warga mendukung program itu",
+      "Dari 3 orang yang ditanya di satu kampung, disimpulkan seluruh warga kota mendukung program itu",
+      "Dari survei 100 orang di lima kecamatan, 70 persen warga mendukung program itu",
+      "Dari 50 pelanggan di tiga toko berbeda, 40 orang puas dengan layanan itu",
+      "Dari 200 siswa di sepuluh sekolah, 150 siswa menyukai pelajaran itu"
+    ],
+    "answer": 1,
+    "explanation": "Generalisasi ini paling lemah karena contohnya sangat sedikit (3 orang), berasal dari satu tempat, dan kesimpulannya terlalu luas (seluruh warga kota)."
+  },
+  {
+    "id": "tiu-penalaran-induktif-q5",
+    "section": "tiu",
+    "question": "Perbedaan utama penalaran induktif dan penalaran deduktif (silogisme) adalah ...",
+    "options": [
+      "Induktif memberi kemungkinan, sedangkan deduktif memberi kepastian bila premisnya benar",
+      "Induktif selalu benar, deduktif selalu salah",
+      "Induktif memakai angka, deduktif memakai kata",
+      "Induktif hanya untuk soal matematika, deduktif hanya untuk soal bahasa",
+      "Keduanya sama-sama memberi kepastian mutlak"
+    ],
+    "answer": 0,
+    "explanation": "Kesimpulan induktif hanya memberi kemungkinan, sedangkan kesimpulan deduktif pasti benar bila premisnya benar."
+  },
+  {
+    "id": "tiu-analitis-q1",
+    "section": "tiu",
+    "question": "Lima anak antre membeli tiket: Andi, Budi, Candra, Dedi, dan Eko. Andi tepat di depan Budi. Candra tepat di belakang Budi. Dedi berada di belakang Candra. Eko paling belakang. Siapa yang berada di urutan ketiga?",
+    "options": [
+      "Andi",
+      "Budi",
+      "Candra",
+      "Dedi",
+      "Eko"
+    ],
+    "answer": 2,
+    "explanation": "Urutannya adalah Andi, Budi, Candra, Dedi, Eko, jadi posisi ketiga adalah Candra."
+  },
+  {
+    "id": "tiu-analitis-q2",
+    "section": "tiu",
+    "question": "Lima orang duduk berurutan di bangku: Fajar, Gita, Hana, Iwan, dan Joko. Gita duduk di tengah. Fajar duduk di ujung kiri. Hana duduk tepat di sebelah kanan Gita. Iwan tidak duduk di ujung kanan. Siapa yang duduk di ujung kanan?",
+    "options": [
+      "Fajar",
+      "Gita",
+      "Hana",
+      "Iwan",
+      "Joko"
+    ],
+    "answer": 4,
+    "explanation": "Gita di tengah (posisi 3), Fajar di ujung kiri (posisi 1), Hana tepat di kanan Gita (posisi 4). Iwan tidak di ujung kanan, jadi Iwan di posisi 2 dan Joko di ujung kanan (posisi 5)."
+  },
+  {
+    "id": "tiu-analitis-q3",
+    "section": "tiu",
+    "question": "Piket kelas Senin sampai Jumat diisi oleh lima siswa: Rina, Sinta, Tono, Umar, dan Vina. Rina piket Senin. Tono piket sehari setelah Sinta. Umar piket Jumat. Vina piket sehari sebelum Umar. Siapa yang piket Rabu?",
+    "options": [
+      "Rina",
+      "Sinta",
+      "Tono",
+      "Umar",
+      "Vina"
+    ],
+    "answer": 2,
+    "explanation": "Rina Senin, Umar Jumat, Vina sehari sebelum Umar berarti Kamis. Sisa Selasa dan Rabu untuk Sinta dan Tono, dan karena Tono sehari setelah Sinta, Sinta Selasa dan Tono Rabu."
+  },
+  {
+    "id": "tiu-analitis-q4",
+    "section": "tiu",
+    "question": "Empat pekerjaan, memasak, mencuci, menyapu, dan mengepel, dikerjakan oleh empat orang: Ani, Beni, Cici, dan Doni. Ani tidak memasak dan tidak mencuci. Beni memasak. Cici tidak menyapu dan tidak mengepel. Siapa yang mencuci?",
+    "options": [
+      "Ani",
+      "Beni",
+      "Cici",
+      "Doni",
+      "Tidak dapat ditentukan"
+    ],
+    "answer": 2,
+    "explanation": "Beni memasak, sehingga Cici yang tidak menyapu dan tidak mengepel hanya bisa mencuci. Jawabannya pasti Cici."
+  },
+  {
+    "id": "tiu-analitis-q5",
+    "section": "tiu",
+    "question": "Lima kotak A, B, C, D, dan E disusun dari kiri ke kanan. Kotak B berada di antara A dan C. Kotak D berada di ujung kanan. Kotak E berada tepat di sebelah kiri D. Kotak A tidak berada di ujung kiri. Susunan kotak dari kiri ke kanan adalah ...",
+    "options": [
+      "A, B, C, E, D",
+      "C, B, A, E, D",
+      "B, A, C, E, D",
+      "C, A, B, E, D",
+      "A, C, B, E, D"
+    ],
+    "answer": 1,
+    "explanation": "D di ujung kanan (posisi 5) dan E tepat di kirinya (posisi 4). B di antara A dan C, dan karena A tidak di ujung kiri, susunannya adalah C, B, A, E, D."
+  },
+  {
+    "id": "tiu-penalaran-matriks-q1",
+    "section": "tiu",
+    "question": "Perhatikan matriks berikut. Baris 1: 2, 4, 6. Baris 2: 3, 6, 9. Baris 3: 4, 8, ?. Bilangan yang tepat untuk menggantikan tanda tanya adalah ...",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "Tiap baris adalah kelipatan bilangan pertamanya: baris 1 kelipatan 2, baris 2 kelipatan 3, jadi baris 3 kelipatan 4, yaitu 4, 8, 12."
+  },
+  {
+    "id": "tiu-penalaran-matriks-q2",
+    "section": "tiu",
+    "question": "Perhatikan matriks berikut. Baris 1: 4, 7, 11. Baris 2: 5, 8, 13. Baris 3: 6, 9, ?. Bilangan yang tepat untuk menggantikan tanda tanya adalah ...",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "Di tiap baris, bilangan ketiga adalah jumlah dua bilangan sebelumnya: 4 + 7 = 11 dan 5 + 8 = 13, jadi 6 + 9 = 15."
+  },
+  {
+    "id": "tiu-penalaran-matriks-q3",
+    "section": "tiu",
+    "question": "Perhatikan matriks berikut. Baris 1: 3, 2, 6. Baris 2: 5, 4, 20. Baris 3: 6, 3, ?. Bilangan yang tepat untuk menggantikan tanda tanya adalah ...",
+    "options": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "answer": 3,
+    "explanation": "Di tiap baris, bilangan ketiga adalah hasil perkalian dua bilangan sebelumnya: 3 x 2 = 6 dan 5 x 4 = 20, jadi 6 x 3 = 18."
+  },
+  {
+    "id": "tiu-penalaran-matriks-q4",
+    "section": "tiu",
+    "question": "Perhatikan matriks berikut. Baris 1: 2, 6, 7. Baris 2: 5, 4, 6. Baris 3: 8, 5, ?. Bilangan yang tepat untuk menggantikan tanda tanya adalah ...",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Jumlah tiap baris dan tiap kolom adalah 15: baris 1 berjumlah 15, baris 2 berjumlah 15, kolom 1 dan 2 juga berjumlah 15, jadi 8 + 5 + ? = 15, sehingga ? = 2."
+  },
+  {
+    "id": "tiu-penalaran-matriks-q5",
+    "section": "tiu",
+    "question": "Perhatikan diagonal utama (dari kiri atas ke kanan bawah) pada matriks berikut. Baris 1: 4, 9, 2. Baris 2: 7, 6, 5. Baris 3: 3, 8, ?. Bilangan yang tepat untuk menggantikan tanda tanya adalah ...",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Diagonal utama adalah 4, 6, ?, yang bertambah 2 setiap langkah, jadi bilangan berikutnya adalah 8."
   }
 ];

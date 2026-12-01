@@ -65,8 +65,8 @@ export interface ChecklistItem {
 export interface TryoutResult {
   /** id baris tryout_attempt — dipakai untuk membuka halaman review jawaban. */
   id: string;
-  /** Tryout yang dikerjakan: "1" (Dasar) atau "2" (HOTS). */
-  tryoutId: "1" | "2";
+  /** Tryout yang dikerjakan: "1" (Dasar), "2" (HOTS), atau "3" (Kisi-Kisi 2026). */
+  tryoutId: "1" | "2" | "3";
   date: string; // ISO string
   twk: number;
   tiu: number;

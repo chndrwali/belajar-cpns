@@ -5,14 +5,14 @@ import Link from "next/link";
 import { useMutation } from "@tanstack/react-query";
 import { motion } from "motion/react";
 import { ArrowLeft, ArrowRight, Check, CheckCircle2, Flag, RotateCcw, Timer } from "lucide-react";
-import { PASSING_GRADE, TRYOUT_MINUTES, scoreKnowledge, scoreTkp } from "@/lib/cpns/types";
+import { scoreKnowledge, scoreTkp } from "@/lib/cpns/types";
 import type { Question, TryoutResult } from "@/lib/cpns/types";
 import type { TryoutConfig } from "@/lib/cpns/tryouts";
+import { passingGradeFor, sectionRanges } from "@/lib/cpns/tryouts";
 import { useTRPC } from "@/trpc/client";
 import { friendlyProgressError, useDashboardProgress, useInvalidateDashboard } from "@/components/cpns/progress-hooks";
 
 const LETTERS = ["A", "B", "C", "D", "E"];
-const TOTAL_SECONDS = TRYOUT_MINUTES * 60;
 
 // ---------------------------------------------------------------------------
 // DRAF TRYOUT (localStorage, sementara, hanya di perangkat ini)
@@ -64,15 +64,20 @@ function formatTime(s: number): string {
   return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
 }
 
-function sectionOf(index: number): { key: string; label: string; color: string } {
-  if (index < 30) return { key: "twk", label: "TWK", color: "bg-teal-700" };
-  if (index < 65) return { key: "tiu", label: "TIU", color: "bg-amber-800" };
-  return { key: "tkp", label: "TKP", color: "bg-blue-700" };
-}
-
 export function TryoutPlayer({ config }: { config: TryoutConfig }) {
   const QUESTIONS = config.questions;
   const DRAFT_KEY = config.draftKey;
+  /** Jumlah soal dan batas waktu mengikuti paket tryout (Tryout 1-2: 110 soal/100 menit, Tryout 3: 25 soal/25 menit). */
+  const TOTAL = QUESTIONS.length;
+  const TOTAL_SECONDS = config.minutes * 60;
+  const RANGES = sectionRanges(QUESTIONS);
+  const PG = passingGradeFor(QUESTIONS);
+  /** Paket latihan fokus (bukan simulasi SKD penuh) bila jumlah soalnya bukan 110. */
+  const isDrill = TOTAL !== 110;
+  const sectionOf = (index: number): { key: string; label: string; color: string } => {
+    const r = RANGES.find((g) => index >= g.start && index < g.end);
+    return r ?? { key: "twk", label: "TWK", color: "bg-teal-700" };
+  };
   const [phase, setPhase] = useState<"intro" | "running" | "result">("intro");
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<number, number>>({});
@@ -159,7 +164,7 @@ export function TryoutPlayer({ config }: { config: TryoutConfig }) {
       tiu,
       tkp,
       total,
-      passed: twk >= PASSING_GRADE.twk && tiu >= PASSING_GRADE.tiu && tkp >= PASSING_GRADE.tkp,
+      passed: twk >= PG.twk && tiu >= PG.tiu && tkp >= PG.tkp,
       durationSeconds: TOTAL_SECONDS - secondsLeftRef.current,
     };
     setLastResult(result);
@@ -236,7 +241,7 @@ export function TryoutPlayer({ config }: { config: TryoutConfig }) {
     submittedRef.current = false;
     setAnswers(d.answers ?? {});
     setFlagged(d.flagged ?? {});
-    setIndex(Math.min(Math.max(0, d.index ?? 0), 109));
+    setIndex(Math.min(Math.max(0, d.index ?? 0), TOTAL - 1));
     setSecondsLeft(Math.max(1, Math.ceil((d.endsAt - Date.now()) / 1000)));
     setSaveState("idle");
     endsAtRef.current = d.endsAt;
@@ -264,7 +269,7 @@ export function TryoutPlayer({ config }: { config: TryoutConfig }) {
             <p className="font-bold text-ink">Kamu punya tryout yang belum selesai</p>
             <p className="mt-1 text-sm leading-relaxed text-muted-text">
               Terakhir disimpan {new Date(draft.savedAt).toLocaleString("id-ID")} · sudah dijawab{" "}
-              {draftAnswered} dari 110 soal, sisa waktu {formatTime(draftSecondsLeft)}. Lanjutkan
+              {draftAnswered} dari {TOTAL} soal, sisa waktu {formatTime(draftSecondsLeft)}. Lanjutkan
               dari posisi terakhir, atau mulai dari awal.
             </p>
             <div className="mt-4 flex flex-wrap gap-3">
@@ -284,31 +289,50 @@ export function TryoutPlayer({ config }: { config: TryoutConfig }) {
           </div>
         ) : null}
         <div className="rounded-lg border border-ink/10 bg-white p-8">
-          <p className="text-xs font-semibold tracking-[0.2em] text-teal-700 uppercase">Simulasi ujian</p>
+          <p className="text-xs font-semibold tracking-[0.2em] text-teal-700 uppercase">{isDrill ? "Latihan fokus" : "Simulasi ujian"}</p>
           <h1 className="font-display mt-2 text-3xl font-extrabold text-ink">{config.title}</h1>
           <p className="mt-3 leading-relaxed text-muted-text">
-            {config.subtitle} Simulasi Seleksi Kompetensi Dasar persis format ujian: 110 soal
-            dalam 100 menit. TWK 30 soal, TIU 35 soal, TKP 45 soal. TWK dan TIU: benar 5 poin,
-            salah 0. TKP: tiap jawaban bernilai 1–5 poin.
+            {config.subtitle}{" "}
+            {isDrill ? (
+              <>
+                Latihan fokus {TOTAL} soal dalam {config.minutes} menit. TWK dan TIU: benar 5 poin,
+                salah 0. Target tiap bagian dihitung proporsional dari passing grade SKD.
+              </>
+            ) : (
+              <>
+                Simulasi Seleksi Kompetensi Dasar persis format ujian: 110 soal dalam 100 menit. TWK
+                30 soal, TIU 35 soal, TKP 45 soal. TWK dan TIU: benar 5 poin, salah 0. TKP: tiap
+                jawaban bernilai 1–5 poin.
+              </>
+            )}
           </p>
           <div className="mt-6 grid gap-3 sm:grid-cols-3">
-            <div className="rounded-md bg-teal-50 p-4">
-              <p className="font-bold text-teal-800">TWK · 30 soal</p>
-              <p className="mt-1 text-sm text-teal-900/70">Passing grade acuan 2024: {PASSING_GRADE.twk}</p>
-            </div>
-            <div className="rounded-md bg-amber-50 p-4">
-              <p className="font-bold text-amber-800">TIU · 35 soal</p>
-              <p className="mt-1 text-sm text-amber-900/70">Passing grade acuan 2024: {PASSING_GRADE.tiu}</p>
-            </div>
-            <div className="rounded-md bg-blue-50 p-4">
-              <p className="font-bold text-blue-800">TKP · 45 soal</p>
-              <p className="mt-1 text-sm text-blue-900/70">Passing grade acuan 2024: {PASSING_GRADE.tkp}</p>
-            </div>
+            {RANGES.map((g) => {
+              const count = g.end - g.start;
+              const full = g.key === "twk" ? 30 : g.key === "tiu" ? 35 : 45;
+              const pg = PG[g.key];
+              const tone =
+                g.key === "twk"
+                  ? { bg: "bg-teal-50", title: "text-teal-800", sub: "text-teal-900/70" }
+                  : g.key === "tiu"
+                    ? { bg: "bg-amber-50", title: "text-amber-800", sub: "text-amber-900/70" }
+                    : { bg: "bg-blue-50", title: "text-blue-800", sub: "text-blue-900/70" };
+              return (
+                <div key={g.key} className={`rounded-md p-4 ${tone.bg}`}>
+                  <p className={`font-bold ${tone.title}`}>
+                    {g.label} · {count} soal
+                  </p>
+                  <p className={`mt-1 text-sm ${tone.sub}`}>
+                    {count === full ? `Passing grade acuan 2024: ${pg}` : `Target proporsional PG SKD: ${pg}`}
+                  </p>
+                </div>
+              );
+            })}
           </div>
           <ul className="mt-6 space-y-2 text-sm text-muted-text">
-            <li>· Timer 100 menit berjalan mundur dan tryout otomatis terkumpul saat waktu habis.</li>
+            <li>· Timer {config.minutes} menit berjalan mundur dan tryout otomatis terkumpul saat waktu habis.</li>
             <li>· Kamu bisa lompat ke soal mana pun lewat grid nomor soal dan menandai soal yang ragu-ragu.</li>
-            <li>· Setelah selesai, kamu melihat skor TWK, TIU, dan TKP terpisah, status lolos/tidak, dan pembahasan semua soal.</li>
+            <li>· Setelah selesai, kamu melihat skor {RANGES.map((g) => g.label).join(", ")} terpisah, status lolos/tidak, dan pembahasan semua soal.</li>
             <li>· Jawaban dan sisa waktumu tersimpan otomatis di perangkat ini, kalau tab tertutup atau halaman di-refresh, kamu bisa melanjutkan tryout dari posisi terakhir.</li>
             <li>· Riwayat tryout tersimpan di akunmu. Login dulu supaya tidak hilang.</li>
           </ul>
@@ -316,10 +340,12 @@ export function TryoutPlayer({ config }: { config: TryoutConfig }) {
             onClick={start}
             className="mt-8 inline-flex items-center gap-2 rounded-md bg-brand px-8 py-3.5 text-sm font-semibold text-white shadow-soft transition hover:bg-brand-deep"
           >
-            <Timer className="h-4 w-4" /> Mulai Tryout · 100 Menit
+            <Timer className="h-4 w-4" /> Mulai Tryout · {config.minutes} Menit
           </button>
           <p className="mt-3 text-xs text-muted-text">
-            Passing grade di atas adalah acuan 2024, bukan pengumuman final 2026. Soal latihan buatan, bukan soal resmi BKN.
+            {isDrill
+              ? "Target tiap bagian dihitung proporsional dari passing grade SKD (KepmenPANRB 674/2026). Soal latihan buatan, bukan soal resmi BKN."
+              : "Passing grade di atas adalah acuan 2024, bukan pengumuman final 2026. Soal latihan buatan, bukan soal resmi BKN."}
           </p>
         </div>
 
@@ -371,23 +397,32 @@ export function TryoutPlayer({ config }: { config: TryoutConfig }) {
           <p className="mt-2 text-white/80">
             Total skor {r.total} · Waktu yang dipakai {Math.floor(r.durationSeconds / 60)} menit {r.durationSeconds % 60} detik
           </p>
-          <p className="mt-1 text-sm text-white/60">Passing grade acuan 2024 · TWK {PASSING_GRADE.twk}, TIU {PASSING_GRADE.tiu}, TKP {PASSING_GRADE.tkp}.</p>
+          <p className="mt-1 text-sm text-white/60">
+            {isDrill
+              ? `Target proporsional dari passing grade SKD · ${RANGES.map((g) => `${g.label} ${PG[g.key]}`).join(", ")}.`
+              : `Passing grade acuan 2024 · TWK ${PG.twk}, TIU ${PG.tiu}, TKP ${PG.tkp}.`}
+          </p>
         </div>
         <div className="mt-4 grid gap-3 sm:grid-cols-3">
-          {([
-            { label: "TWK", score: r.twk, max: 150, pg: PASSING_GRADE.twk, color: "text-teal-700" },
-            { label: "TIU", score: r.tiu, max: 175, pg: PASSING_GRADE.tiu, color: "text-amber-800" },
-            { label: "TKP", score: r.tkp, max: 225, pg: PASSING_GRADE.tkp, color: "text-blue-700" },
-          ] as const).map((s) => (
-            <div key={s.label} className="rounded-lg border border-ink/10 bg-white p-5 text-center">
-              <p className={`text-sm font-bold ${s.color}`}>{s.label}</p>
-              <p className="font-mono mt-1 text-3xl font-bold text-ink">{s.score}</p>
-              <p className="text-xs text-muted-text">dari {s.max} · PG {s.pg}</p>
-              <p className={`mt-2 text-sm font-semibold ${s.score >= s.pg ? "text-success" : "text-danger"}`}>
-                {s.score >= s.pg ? "Lolos" : `Kurang ${s.pg - s.score} poin`}
-              </p>
-            </div>
-          ))}
+          {RANGES.map((g) => {
+            const count = g.end - g.start;
+            const max = count * 5;
+            const pg = PG[g.key];
+            const score = g.key === "twk" ? r.twk : g.key === "tiu" ? r.tiu : r.tkp;
+            const color = g.key === "twk" ? "text-teal-700" : g.key === "tiu" ? "text-amber-800" : "text-blue-700";
+            return (
+              <div key={g.key} className="rounded-lg border border-ink/10 bg-white p-5 text-center">
+                <p className={`text-sm font-bold ${color}`}>{g.label}</p>
+                <p className="font-mono mt-1 text-3xl font-bold text-ink">{score}</p>
+                <p className="text-xs text-muted-text">
+                  dari {max} · {isDrill ? `target ${pg}` : `PG ${pg}`}
+                </p>
+                <p className={`mt-2 text-sm font-semibold ${score >= pg ? "text-success" : "text-danger"}`}>
+                  {score >= pg ? "Lolos" : `Kurang ${pg - score} poin`}
+                </p>
+              </div>
+            );
+          })}
         </div>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <button onClick={start} className="inline-flex items-center gap-2 rounded-md bg-ink px-6 py-3 text-sm font-semibold text-white">
@@ -460,7 +495,7 @@ export function TryoutPlayer({ config }: { config: TryoutConfig }) {
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-3 sm:px-6">
           <div className="flex items-center gap-2">
             <span className={`rounded-full px-2.5 py-1 text-xs font-bold text-white ${sec.color}`}>{sec.label}</span>
-            <span className="font-mono text-sm font-semibold">Soal {index + 1} dari 110</span>
+            <span className="font-mono text-sm font-semibold">Soal {index + 1} dari {TOTAL}</span>
             <span className="hidden text-sm text-white/70 sm:inline">· Dijawab {answeredCount} · Ragu-ragu {flaggedCount}</span>
           </div>
           <div className={`flex items-center gap-1.5 rounded-full px-3 py-1 font-mono text-sm font-bold ${lowTime ? "animate-pulse bg-danger" : "bg-white/15"}`}>
@@ -468,7 +503,7 @@ export function TryoutPlayer({ config }: { config: TryoutConfig }) {
           </div>
         </div>
         <div className="h-1.5 bg-white/10">
-          <div className="h-full bg-brand transition-all" style={{ width: `${(answeredCount / 110) * 100}%` }} />
+          <div className="h-full bg-brand transition-all" style={{ width: `${(answeredCount / TOTAL) * 100}%` }} />
         </div>
       </div>
 
@@ -519,9 +554,9 @@ export function TryoutPlayer({ config }: { config: TryoutConfig }) {
                 <Flag className="h-4 w-4" /> {isFlagged ? "Ragu-ragu" : "Tandai ragu"}
               </button>
             </div>
-            {index < 109 ? (
+            {index < TOTAL - 1 ? (
               <button
-                onClick={() => setIndex((i) => Math.min(109, i + 1))}
+                onClick={() => setIndex((i) => Math.min(TOTAL - 1, i + 1))}
                 className="inline-flex items-center gap-1.5 rounded-md bg-brand px-5 py-2 text-sm font-semibold text-white"
               >
                 Selanjutnya <ArrowRight className="h-4 w-4" />
@@ -529,7 +564,7 @@ export function TryoutPlayer({ config }: { config: TryoutConfig }) {
             ) : (
               <button
                 onClick={() => {
-                  if (answeredCount < 110) {
+                  if (answeredCount < TOTAL) {
                     const firstUnanswered = QUESTIONS.findIndex((_, i) => answers[i] === undefined);
                     if (firstUnanswered >= 0) setIndex(firstUnanswered);
                     return;
@@ -538,7 +573,7 @@ export function TryoutPlayer({ config }: { config: TryoutConfig }) {
                 }}
                 className="inline-flex items-center gap-1.5 rounded-md bg-brand px-5 py-2 text-sm font-semibold text-white"
               >
-                {answeredCount < 110 ? `Selesai · masih ${110 - answeredCount} belum dijawab` : "Selesai & Lihat Hasil"}
+                {answeredCount < TOTAL ? `Selesai · masih ${TOTAL - answeredCount} belum dijawab` : "Selesai & Lihat Hasil"}
               </button>
             )}
           </div>
@@ -547,18 +582,14 @@ export function TryoutPlayer({ config }: { config: TryoutConfig }) {
         <aside className="rounded-lg border border-ink/10 bg-white p-5 lg:sticky lg:top-32 lg:self-start">
           <h2 className="text-sm font-bold text-ink">Navigasi Soal</h2>
           <div className="mt-3 space-y-3">
-            {([
-              { label: "TWK", range: [0, 30], color: "bg-teal-700" },
-              { label: "TIU", range: [30, 65], color: "bg-amber-800" },
-              { label: "TKP", range: [65, 110], color: "bg-blue-700" },
-            ] as const).map((g) => (
+            {RANGES.map((g) => (
               <div key={g.label}>
                 <p className="mb-1.5 flex items-center gap-1.5 text-xs font-bold text-muted-text">
-                  <span className={`h-2.5 w-2.5 rounded-full ${g.color}`} /> {g.label} · Soal {g.range[0] + 1}–{g.range[1]}
+                  <span className={`h-2.5 w-2.5 rounded-full ${g.color}`} /> {g.label} · Soal {g.start + 1}–{g.end}
                 </p>
                 <div className="grid grid-cols-5 gap-1.5">
-                  {Array.from({ length: g.range[1] - g.range[0] }, (_, k) => {
-                    const i = g.range[0] + k;
+                  {Array.from({ length: g.end - g.start }, (_, k) => {
+                    const i = g.start + k;
                     const answeredQ = answers[i] !== undefined;
                     const active = i === index;
                     const fl = flagged[i];

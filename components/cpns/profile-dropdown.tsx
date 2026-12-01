@@ -79,10 +79,10 @@ export function ProfileDropdown() {
       ? dashboard.tryoutHistory[dashboard.tryoutHistory.length - 1]
       : null;
   // Riwayat tryout: terbaru dulu (server mengembalikan urutan menaik),
-  // dipisah per tryout supaya TO 1 dan TO 2 tidak tercampur.
+  // dipisah per tryout supaya TO 1, TO 2, dan TO 3 tidak tercampur.
   const tryoutNewestFirst = dashboard ? [...dashboard.tryoutHistory].reverse() : [];
-  const tryoutGroups: Array<{ id: "1" | "2"; title: string; items: TryoutResult[] }> = (
-    ["1", "2"] as const
+  const tryoutGroups: Array<{ id: "1" | "2" | "3"; title: string; items: TryoutResult[] }> = (
+    ["1", "2", "3"] as const
   )
     .map((id) => ({
       id,

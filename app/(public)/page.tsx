@@ -158,7 +158,8 @@ export default function HomePage() {
               <p className="mt-2 text-sm leading-relaxed text-white/75">
                 Dua set soal persis format SKD (30 TWK, 35 TIU, 45 TKP) dengan timer 100 menit,
                 navigasi nomor soal, tandai ragu-ragu, dan pembahasan per soal setelah selesai.
-                Tryout 2 (HOTS) lebih susah dari Tryout 1.
+                Tryout 2 (HOTS) lebih susah dari Tryout 1, dan Tryout 3 melatih materi baru
+                kisi-kisi 2026.
               </p>
               <Link
                 href="/tryout"

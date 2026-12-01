@@ -172,6 +172,51 @@ export const MATERIALS: Material[] = [
       "B — 'para hadirin sekalian' mubazir (para sudah jamak, sekalian berlebihan), dan 'untuk' bisa dihilangkan tanpa mengubah makna.",
   },
   {
+    slug: "twk-integritas",
+    section: "twk",
+    sectionName: "TWK",
+    title: "Integritas",
+    short: "Jujur, konsisten, dan berani menolak gratifikasi, integritas sebagai pondasi ASN.",
+    estimatedMinutes: 40,
+    keyPoints: [
+      "Integritas adalah keselarasan antara ucapan, keyakinan, dan perbuatan. Orang berintegritas jujur meski tidak ada yang mengawasi.",
+      "Empat pilar integritas: kejujuran, tanggung jawab, konsistensi, dan keteguhan moral.",
+      "Antikorupsi berawal dari integritas: korupsi merusak kepercayaan publik dan merugikan negara, dan pencegahannya dimulai dari sikap pribadi yang jujur.",
+      "Gratifikasi adalah pemberian dalam bentuk apa pun yang berhubungan dengan jabatan. UU 20/2001 Pasal 12B: gratifikasi kepada pegawai negeri dianggap suap bila berhubungan dengan jabatannya dan berlawanan dengan kewajiban atau tugasnya.",
+      "Gratifikasi yang berhubungan dengan jabatan wajib dilaporkan ke KPK dalam 30 hari kerja sejak diterima.",
+      "Konflik kepentingan adalah situasi ketika kepentingan pribadi bertentangan dengan tugas jabatan. Sikap yang benar adalah menghindarinya atau mengungkapkannya, bukan menyembunyikannya.",
+      "Integritas ASN sehari-hari: jujur dalam laporan, tidak memalsukan dokumen, tidak menerima imbalan dari pihak yang dilayani, dan berani menolak perintah yang melanggar aturan (UU 20/2023 tentang ASN).",
+      "Integritas diuji justru saat tidak ada yang melihat: kejujuran kecil seperti tidak memalsukan absensi sama pentingnya dengan menolak suap besar.",
+      "Soal TWK sering berupa studi kasus: pilih sikap yang paling jujur dan sesuai aturan, bukan yang paling menguntungkan diri sendiri.",
+    ],
+    example:
+      "Seorang ASN menerima parsel mahal dari rekanan setelah proyek selesai. Ia merasa itu hanya tanda terima kasih dan tidak memengaruhi keputusannya. Apa yang seharusnya ia lakukan?",
+    exampleAnswer:
+      "Melaporkan parsel itu ke KPK dalam 30 hari kerja, karena gratifikasi yang berhubungan dengan jabatan dianggap suap menurut UU 20/2001 Pasal 12B. Alasan 'hanya tanda terima kasih' tidak menghapus kewajiban melapor, dan menerimanya diam-diam bisa dinilai sebagai suap.",
+  },
+  {
+    slug: "twk-bela-negara",
+    section: "twk",
+    sectionName: "TWK",
+    title: "Bela Negara",
+    short: "Lima nilai dasar bela negara dan cara warga biasa mengamalkannya setiap hari.",
+    estimatedMinutes: 40,
+    keyPoints: [
+      "Bela negara adalah sikap dan perilaku warga negara yang dijiwai kecintaannya kepada NKRI berdasarkan Pancasila dan UUD 1945.",
+      "Dasar hukum bela negara: UUD 1945 Pasal 27 ayat (3) dan Pasal 30 ayat (1).",
+      "Lima nilai dasar bela negara: cinta tanah air; kesadaran berbangsa dan bernegara; setia pada Pancasila sebagai ideologi negara; rela berkorban untuk bangsa dan negara; kemampuan awal bela negara.",
+      "UU 3/2002 tentang Pertahanan Negara Pasal 9: bentuk bela negara meliputi pendidikan kewarganegaraan, pelatihan dasar kemiliteran, pengabdian sebagai prajurit TNI, dan pengabdian sesuai profesi.",
+      "Bela negara tidak harus menjadi tentara: guru yang mengajar dengan baik, dokter yang melayani pasien, dan pelajar yang belajar tekun sedang membela negara sesuai profesinya.",
+      "Contoh bela negara sehari-hari: membayar pajak, menaati hukum, menjaga persatuan, menolak hoaks, ikut kerja bakti, dan menghormati simbol negara.",
+      "Bela negara juga berarti menolak paham yang mengancam NKRI, seperti separatisme, terorisme, dan radikalisme.",
+      "Soal TWK sering berupa studi kasus sikap sehari-hari, bukan hafalan pasal saja. Tentukan nilai bela negara mana yang paling relevan dengan kasusnya.",
+    ],
+    example:
+      "Seorang dokter muda memilih bertugas di daerah terpencil meski gajinya lebih kecil daripada di kota. Nilai bela negara apa yang paling ia tunjukkan?",
+    exampleAnswer:
+      "Rela berkorban untuk bangsa dan negara, sekaligus pengabdian sesuai profesi menurut UU 3/2002 Pasal 9. Ia mengorbankan kenyamanan dan penghasilan demi melayani masyarakat yang membutuhkan.",
+  },
+  {
     slug: "tiu-verbal",
     section: "tiu",
     sectionName: "TIU",
@@ -232,6 +277,70 @@ export const MATERIALS: Material[] = [
       "Sebuah segitiga menghadap ke atas, di dalamnya ada satu titik di sudut kiri bawah. Jika gambar diputar 180°, di mana posisi titiknya?",
     exampleAnswer:
       "Segitiga menghadap ke bawah, titik berada di sudut kanan atas — rotasi 180° membalik atas-bawah sekaligus kiri-kanan.",
+  },
+  {
+    slug: "tiu-penalaran-induktif",
+    section: "tiu",
+    sectionName: "TIU",
+    title: "Penalaran Induktif",
+    short: "Menarik kesimpulan umum dari beberapa contoh, dan membedakan generalisasi kuat dari yang lemah.",
+    estimatedMinutes: 45,
+    keyPoints: [
+      "Penalaran induktif adalah cara menarik kesimpulan umum dari sejumlah contoh atau pengamatan yang terpisah.",
+      "Kesimpulan induktif memberi kemungkinan, bukan kepastian mutlak. Berbeda dengan silogisme (deduktif) yang kesimpulannya pasti bila premisnya benar.",
+      "Generalisasi kuat: contohnya banyak, berasal dari kelompok yang beragam, dan tidak ada contoh yang bertentangan.",
+      "Generalisasi lemah: contohnya sedikit, tidak mewakili kelompoknya, atau ada contoh yang bertentangan dengan kesimpulan itu.",
+      "Jebakan paling umum adalah generalisasi tergesa-gesa, yaitu menyimpulkan terlalu cepat dari satu atau dua contoh saja.",
+      "Cara menilai: tanyakan apakah contohnya cukup banyak, apakah berasal dari kelompok yang beragam, dan apakah ada contoh yang menyangkal kesimpulan itu.",
+      "Penalaran induktif adalah headline verbal skill per KepmenPANRB 674/2026, yang menggantikan analogi kata sebagai fokus utama.",
+      "Strategi soal: bandingkan semua opsi, pilih generalisasi yang didukung contoh paling banyak dan paling beragam, dan buang opsi yang bertentangan dengan data.",
+    ],
+    example:
+      "Diamati: 5 dari 5 siswa yang belajar dengan jadwal teratur lulus ujian. Kesimpulan yang paling tepat adalah?",
+    exampleAnswer:
+      "Kemungkinan besar siswa yang belajar dengan jadwal teratur lebih mudah lulus. Perhatikan kata 'kemungkinan besar', karena induktif tidak memberi kepastian mutlak, dan 5 contoh dari satu sekolah belum cukup untuk menyimpulkan semua siswa di semua tempat.",
+  },
+  {
+    slug: "tiu-analitis",
+    section: "tiu",
+    sectionName: "TIU",
+    title: "Penalaran Analitis",
+    short: "Mengurai syarat dan batasan untuk menentukan urutan, posisi, dan keputusan yang tepat.",
+    estimatedMinutes: 45,
+    keyPoints: [
+      "Penalaran analitis adalah kemampuan mengurai informasi yang kompleks menjadi bagian-bagian yang bisa diuji satu demi satu.",
+      "Jenis soal yang sering keluar: urutan antrean, posisi duduk, jadwal piket, dan siapa mengerjakan apa.",
+      "Langkah pertama: tulis semua syarat dalam bentuk yang ringkas, misalnya dengan tabel atau garis urutan. Jangan menghafal syaratnya di kepala.",
+      "Cari syarat yang paling mengikat dulu, karena syarat itu paling banyak membatasi kemungkinan dan paling cepat mempersempit jawaban.",
+      "Jawaban benar adalah satu-satunya opsi yang tidak melanggar satu pun syarat. Uji tiap opsi dengan semua syarat, bukan hanya dengan satu syarat.",
+      "Satu syarat yang terlewat bisa membalikkan jawaban, jadi periksa ulang syarat yang sudah kamu pakai sebelum memilih.",
+      "Latihan terbaik: kerjakan soal analitis dengan menulis di kertas, karena syaratnya sering lebih dari tiga dan sulit diingat semuanya sekaligus.",
+    ],
+    example:
+      "Lima anak antre membeli tiket: Andi, Budi, Candra, Dedi, dan Eko. Andi tepat di depan Budi, Candra tepat di belakang Budi, Dedi berada di belakang Candra, dan Eko paling belakang. Siapa yang berada di urutan ketiga?",
+    exampleAnswer:
+      "Candra. Urutannya adalah Andi, Budi, Candra, Dedi, Eko, jadi posisi ketiga adalah Candra.",
+  },
+  {
+    slug: "tiu-penalaran-matriks",
+    section: "tiu",
+    sectionName: "TIU",
+    title: "Penalaran Matriks",
+    short: "Membaca pola matriks dari baris, kolom, dan diagonal untuk menemukan bagian yang hilang.",
+    estimatedMinutes: 40,
+    keyPoints: [
+      "Penalaran matriks adalah kemampuan menemukan aturan yang berlaku di dalam sebuah grid, lalu menentukan bagian yang hilang.",
+      "Selalu periksa tiga arah: baris (kiri ke kanan), kolom (atas ke bawah), dan diagonal (miring).",
+      "Pola yang sering keluar: penjumlahan atau pengurangan antar sel, perkalian, selisih yang tetap, dan pola yang bergantian.",
+      "Langkah kerja: cari dulu baris atau kolom yang lengkap, temukan aturannya, lalu uji aturan itu di baris atau kolom lain.",
+      "Kalau aturan di satu baris cocok tetapi di baris lain tidak, aturannya salah. Buang dan cari aturan lain.",
+      "Karena tryout ini berbasis teks, matriks ditulis sebagai grid angka atau simbol dengan aturan yang bisa dijelaskan dengan kata-kata, mengikuti cara soal figural yang sudah ada.",
+      "Strategi: kerjakan dari angka yang paling sederhana dulu, misalnya baris yang angkanya kecil atau polanya paling jelas.",
+    ],
+    example:
+      "Perhatikan matriks berikut. Baris 1: 2, 4, 6. Baris 2: 3, 6, 9. Baris 3: 4, 8, ?. Bilangan yang tepat untuk menggantikan tanda tanya adalah?",
+    exampleAnswer:
+      "12. Tiap baris adalah kelipatan bilangan pertamanya: baris 1 kelipatan 2 (2, 4, 6), baris 2 kelipatan 3 (3, 6, 9), jadi baris 3 kelipatan 4 (4, 8, 12).",
   },
   {
     slug: "tkp-pelayanan-publik",
