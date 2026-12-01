@@ -13,9 +13,10 @@ type Filter = "all" | (typeof SECTIONS)[number];
 
 const FILTERS: { key: Filter; label: string }[] = [
   { key: "all", label: "Semua" },
-  { key: "twk", label: "TWK (8)" },
-  { key: "tiu", label: "TIU (3)" },
-  { key: "tkp", label: "TKP (6)" },
+  ...SECTIONS.map((s) => ({
+    key: s as Filter,
+    label: `${s.toUpperCase()} (${MATERIALS.filter((m) => m.section === s).length})`,
+  })),
 ];
 
 export function MateriList() {
