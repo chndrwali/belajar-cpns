@@ -105,10 +105,10 @@ export const TRYOUTS: Record<"1" | "2" | "3", TryoutConfig> = {
     title: "Tryout SKD 3 — Kisi-Kisi 2026",
     shortTitle: "Tryout 3",
     subtitle:
-      "Latihan fokus 25 soal materi baru kisi-kisi 2026 (KepmenPANRB 674/2026): Integritas, Bela Negara, Penalaran Induktif, Penalaran Analitis, dan Penalaran Matriks. TWK 10 soal, TIU 15 soal.",
-    level: "Fokus · Kisi-Kisi 2026",
+      "Paket penuh 110 soal sesuai kisi-kisi resmi KepmenPANRB 674/2026: TWK 30, TIU 35, TKP 45, mencakup semua subtopik kisi-kisi termasuk Integritas, Bela Negara, Penalaran Induktif, Analitis, dan Matriks.",
+    level: "Kisi-Kisi 2026",
     questions: TRYOUT_QUESTIONS_3,
-    minutes: 25,
+    minutes: 100,
     draftKey: "belajar-cpns:tryout-draft-3",
   },
 };

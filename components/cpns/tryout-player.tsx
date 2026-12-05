@@ -67,7 +67,7 @@ function formatTime(s: number): string {
 export function TryoutPlayer({ config }: { config: TryoutConfig }) {
   const QUESTIONS = config.questions;
   const DRAFT_KEY = config.draftKey;
-  /** Jumlah soal dan batas waktu mengikuti paket tryout (Tryout 1-2: 110 soal/100 menit, Tryout 3: 25 soal/25 menit). */
+  /** Jumlah soal dan batas waktu mengikuti paket tryout (semua tryout: 110 soal/100 menit). */
   const TOTAL = QUESTIONS.length;
   const TOTAL_SECONDS = config.minutes * 60;
   const RANGES = sectionRanges(QUESTIONS);

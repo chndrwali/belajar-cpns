@@ -15,4 +15,15 @@ export const EBOOK_REFERENCES: EbookReference[] = [
     ],
     url: "https://drive.google.com/drive/folders/1mK4x6Xl8f2ITdbfiUmVeizyf10n1ut11",
   },
+  {
+    title: "Kisi-Kisi SKD 2026 (KepmenPANRB 674/2026)",
+    desc: "Dokumen resmi KemenPANRB berisi materi SKD 2026 dan nilai ambang batas. Semua soal di situs ini disusun mengikuti kisi-kisi ini.",
+    items: [
+      "TWK 30 soal",
+      "TIU 35 soal",
+      "TKP 45 soal",
+      "Nilai ambang batas SKD",
+    ],
+    url: "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf",
+  },
 ];

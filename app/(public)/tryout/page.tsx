@@ -12,11 +12,10 @@ export default function TryoutSelectPage() {
         <p className="text-xs font-semibold tracking-[0.2em] text-teal-700 uppercase">Simulasi ujian</p>
         <h1 className="mt-2 text-3xl font-bold text-ink">Pilih Tryout SKD</h1>
         <p className="mt-3 leading-relaxed text-muted-text">
-          Dua set soal, format sama persis seperti ujian: 110 soal dalam 100 menit (TWK 30, TIU 35,
+          Tiga set soal, format sama persis seperti ujian: 110 soal dalam 100 menit (TWK 30, TIU 35,
           TKP 45). Kerjakan Tryout 1 dulu untuk pemanasan, lalu tantang dirimu dengan Tryout 2 yang
-          lebih susah. Tryout 3 adalah latihan fokus 25 soal materi baru kisi-kisi 2026
-          (KepmenPANRB 674/2026): Integritas, Bela Negara, Penalaran Induktif, Penalaran
-          Analitis, dan Penalaran Matriks.
+          lebih susah. Tryout 3 disusun mengikuti kisi-kisi resmi KepmenPANRB 674/2026, mencakup
+          semua subtopik TWK, TIU, dan TKP.
         </p>
       </Reveal>
       <Stagger className="mt-8 grid gap-4 sm:grid-cols-2">

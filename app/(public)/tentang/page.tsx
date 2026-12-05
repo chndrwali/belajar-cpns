@@ -17,7 +17,7 @@ export default function TentangPage() {
         <p>
           Belajar CPNS adalah platform belajar mandiri untuk Seleksi Kompetensi Dasar (SKD) CPNS —
           gratis, tanpa iklan, dan bisa dipakai tanpa login. Di dalamnya ada 22 materi ringkas TWK,
-          TIU, dan TKP, 195 soal kuis per bab, tiga paket tryout dengan total 245 soal, serta
+          TIU, dan TKP, 195 soal kuis per bab, tiga paket tryout dengan total 330 soal, serta
           checklist dokumen administrasi untuk persiapan pendaftaran.
         </p>
         <p>

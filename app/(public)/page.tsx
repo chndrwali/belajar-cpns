@@ -156,10 +156,10 @@ export default function HomePage() {
               <Timer className="h-8 w-8 text-amber-accent" />
               <h3 className="font-display mt-4 text-2xl font-extrabold">Tryout SKD Lengkap</h3>
               <p className="mt-2 text-sm leading-relaxed text-white/75">
-                Dua set soal persis format SKD (30 TWK, 35 TIU, 45 TKP) dengan timer 100 menit,
+                Tiga set soal persis format SKD (30 TWK, 35 TIU, 45 TKP) dengan timer 100 menit,
                 navigasi nomor soal, tandai ragu-ragu, dan pembahasan per soal setelah selesai.
-                Tryout 2 (HOTS) lebih susah dari Tryout 1, dan Tryout 3 melatih materi baru
-                kisi-kisi 2026.
+                Tryout 2 (HOTS) lebih susah dari Tryout 1, dan Tryout 3 disusun mengikuti
+                kisi-kisi resmi KepmenPANRB 674/2026.
               </p>
               <Link
                 href="/tryout"
@@ -249,7 +249,7 @@ export default function HomePage() {
             desc="Tonton pembahasan soal dari tutor yang sudah terbukti membantu banyak pejuang CPNS. Klik kartu untuk membuka channel-nya di YouTube."
           />
         </Reveal>
-        <Stagger className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        <Stagger className="mt-10 grid gap-4 md:grid-cols-2">
           {YOUTUBE_CHANNELS.map((ch) => (
             <StaggerItem key={ch.name} className="h-full">
               <YoutubeCard channel={ch} />
@@ -281,7 +281,7 @@ export default function HomePage() {
             desc="Kalau lebih suka baca daripada nonton video, folder Google Drive ini berisi ebook dan latihan soal CPNS yang bisa diunduh dan dipelajari sendiri."
           />
         </Reveal>
-        <Stagger className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        <Stagger className="mt-10 grid gap-4 md:grid-cols-2">
           {EBOOK_REFERENCES.map((ebook) => (
             <StaggerItem key={ebook.title} className="h-full">
               <EbookCard ebook={ebook} />
