@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, CheckCircle2, CheckSquare, Clock, ExternalLink, ListChecks, Target, Timer } from "lucide-react";
 import { MATERIALS, SECTION_INFO } from "@/lib/cpns/materials";
+import { QUIZ_QUESTIONS } from "@/lib/cpns/quiz-questions";
+import { TRYOUTS } from "@/lib/cpns/tryouts";
 import { EBOOK_REFERENCES } from "@/lib/cpns/ebooks";
 import { YOUTUBE_CHANNELS } from "@/lib/cpns/youtube";
 import { PASSING_GRADE } from "@/lib/cpns/types";
@@ -29,6 +31,8 @@ const SECTION_CARDS = [
 ];
 
 export default function HomePage() {
+  const tryoutList = Object.values(TRYOUTS);
+  const totalSoalTryout = tryoutList.reduce((total, tryout) => total + tryout.questions.length, 0);
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -61,7 +65,7 @@ export default function HomePage() {
             <span className="text-teal-700">mulai dari sini.</span>
           </h1>
           <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-muted-text sm:text-lg">
-            Materi TWK, TIU, dan TKP yang ringkas, kuis per bab, 2 tryout SKD lengkap 110 soal dengan
+            Materi TWK, TIU, dan TKP yang ringkas, kuis per bab, {tryoutList.length} tryout SKD lengkap 110 soal dengan
             timer, plus checklist administrasi. Semuanya gratis dan bisa dipakai tanpa login.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
@@ -77,21 +81,21 @@ export default function HomePage() {
           <div className="mx-auto mt-10 grid max-w-3xl grid-cols-3 divide-x divide-ink/10 rounded-lg border border-ink/10 bg-white py-4">
             <div>
               <p className="font-display text-2xl font-extrabold text-ink sm:text-3xl">
-                <CountUp to={17} />
+                <CountUp to={MATERIALS.length} />
               </p>
               <p className="mt-1 text-xs text-muted-text sm:text-sm">Materi ringkas</p>
             </div>
             <div>
               <p className="font-display text-2xl font-extrabold text-ink sm:text-3xl">
-                <CountUp to={170} />
+                <CountUp to={QUIZ_QUESTIONS.length} />
               </p>
               <p className="mt-1 text-xs text-muted-text sm:text-sm">Soal kuis per bab</p>
             </div>
             <div>
               <p className="font-display text-2xl font-extrabold text-ink sm:text-3xl">
-                <CountUp to={220} />
+                <CountUp to={totalSoalTryout} />
               </p>
-              <p className="mt-1 text-xs text-muted-text sm:text-sm">Soal tryout SKD (2 set)</p>
+              <p className="mt-1 text-xs text-muted-text sm:text-sm">Soal tryout SKD ({tryoutList.length} set)</p>
             </div>
           </div>
         </GsapHero>
