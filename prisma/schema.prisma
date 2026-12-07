@@ -29,6 +29,7 @@ model User {
   materialProgress  MaterialProgress[]
   quizBest          QuizBest[]
   tryoutAttempts    TryoutAttempt[]
+  skbAttempts       SkbAttempt[]
   checklistProgress ChecklistProgress[]
 
   role       String?
@@ -163,6 +164,29 @@ model TryoutAttempt {
 
   @@index([userId])
   @@map("tryout_attempt")
+}
+
+model SkbAttempt {
+  id              String   @id @default(cuid())
+  userId          String
+  /** Slug formasi SKB, mis. "pranata-komputer-ahli-pertama". */
+  formasiSlug     String
+  /** Jumlah jawaban benar dari total soal paket. */
+  correct         Int
+  totalQuestions  Int
+  /** Skor SKB CAT: benar x 5, tertinggi 500 untuk paket 100 soal. */
+  score           Int
+  durationSeconds Int
+  /** Jawaban tersimpan [{index, chosen}] untuk review pembahasan. */
+  answers         Json?
+  /** Benar per materi: { "<kunci materi>": { correct, total } }. */
+  materialScores  Json?
+  createdAt       DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("skb_attempt")
 }
 
 model ChecklistProgress {

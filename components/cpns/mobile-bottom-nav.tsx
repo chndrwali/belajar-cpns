@@ -2,13 +2,14 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BookOpen, HelpCircle, Home, ListChecks, Timer } from "lucide-react";
+import { BookOpen, Briefcase, HelpCircle, Home, ListChecks, Timer } from "lucide-react";
 
 const ITEMS = [
   { href: "/", label: "Beranda", icon: Home },
   { href: "/materi", label: "Materi", icon: BookOpen },
   { href: "/kuis", label: "Kuis", icon: HelpCircle },
   { href: "/tryout", label: "Tryout", icon: Timer },
+  { href: "/skb", label: "SKB", icon: Briefcase },
   { href: "/checklist", label: "Checklist", icon: ListChecks },
 ];
 
@@ -20,7 +21,9 @@ const ITEMS = [
 export function MobileBottomNav() {
   const pathname = usePathname();
   const isPlayerPage =
-    /^\/kuis\/[^/]+$/.test(pathname) || /^\/tryout\/[^/]+$/.test(pathname);
+    /^\/kuis\/[^/]+$/.test(pathname) ||
+    /^\/tryout\/[^/]+$/.test(pathname) ||
+    /^\/skb\/[^/]+$/.test(pathname);
   if (isPlayerPage) return null;
 
   return (
@@ -28,7 +31,7 @@ export function MobileBottomNav() {
       aria-label="Navigasi bawah"
       className="fixed inset-x-0 bottom-0 z-40 border-t border-ink/10 bg-white pb-[env(safe-area-inset-bottom)] md:hidden"
     >
-      <ul className="mx-auto grid max-w-md grid-cols-5">
+      <ul className="mx-auto grid max-w-md grid-cols-6">
         {ITEMS.map((item) => {
           const active =
             item.href === "/"

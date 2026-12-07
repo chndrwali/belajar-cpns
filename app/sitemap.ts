@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { MATERIALS } from "@/lib/cpns/materials";
+import { SKB_FORMASI } from "@/lib/cpns/skb";
 
 const SITE_URL = "https://belajar-cpns-eta.vercel.app";
 
@@ -10,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/materi",
     "/kuis",
     "/tryout",
+    "/skb",
     "/checklist",
     "/tentang",
     "/privasi",
@@ -26,6 +28,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       { url: `${SITE_URL}/materi/${m.slug}`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
       { url: `${SITE_URL}/kuis/${m.slug}`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     );
+  }
+  for (const f of SKB_FORMASI) {
+    entries.push({
+      url: `${SITE_URL}/skb/${f.slug}`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    });
   }
   return entries;
 }

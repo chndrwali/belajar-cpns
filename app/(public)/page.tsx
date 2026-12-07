@@ -3,6 +3,7 @@ import { ArrowRight, BookOpen, CheckCircle2, CheckSquare, Clock, ExternalLink, L
 import { MATERIALS, SECTION_INFO } from "@/lib/cpns/materials";
 import { QUIZ_QUESTIONS } from "@/lib/cpns/quiz-questions";
 import { TRYOUTS } from "@/lib/cpns/tryouts";
+import { SKB_FORMASI } from "@/lib/cpns/skb";
 import { EBOOK_REFERENCES } from "@/lib/cpns/ebooks";
 import { YOUTUBE_CHANNELS } from "@/lib/cpns/youtube";
 import { PASSING_GRADE } from "@/lib/cpns/types";
@@ -186,6 +187,32 @@ export default function HomePage() {
                 Buka Checklist <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
+          </div>
+        </Reveal>
+      </section>
+
+      {/* SKB per formasi */}
+      <section className="mx-auto max-w-6xl px-4 pb-12 sm:px-6">
+        <Reveal>
+          <div className="rounded-lg border border-ink/10 bg-white p-8">
+            <p className="text-xs font-semibold tracking-[0.2em] text-teal-700 uppercase">
+              Seleksi Kompetensi Bidang
+            </p>
+            <h3 className="font-display mt-2 text-2xl font-extrabold text-ink">
+              Latihan SKB per Formasi
+            </h3>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-text">
+              Lolos SKD saja belum cukup. Latih SKB CAT sesuai jabatan yang kamu lamar,{" "}
+              {SKB_FORMASI[0].questions.length} soal dalam {SKB_FORMASI[0].minutes} menit dengan
+              pembahasan dan skor per materi. Sekarang tersedia untuk {SKB_FORMASI[0].title},
+              formasi lain menyusul.
+            </p>
+            <Link
+              href="/skb"
+              className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-md bg-brand px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-deep"
+            >
+              Latihan SKB <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
           </div>
         </Reveal>
       </section>

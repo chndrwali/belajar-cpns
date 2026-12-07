@@ -13,6 +13,7 @@ const NAV = [
   { href: "/materi", label: "Materi" },
   { href: "/kuis", label: "Kuis" },
   { href: "/tryout", label: "Tryout SKD" },
+  { href: "/skb", label: "SKB" },
   { href: "/checklist", label: "Checklist Administrasi" },
 ];
 
@@ -39,9 +40,9 @@ export function SiteHeader() {
             <Link
               key={item.href}
               href={item.href}
-              aria-current={pathname === item.href ? "page" : undefined}
+              aria-current={item.href === "/" ? (pathname === "/" ? "page" : undefined) : pathname === item.href || pathname.startsWith(`${item.href}/`) ? "page" : undefined}
               className={`rounded-md px-3.5 py-2 text-sm font-medium transition ${
-                pathname === item.href
+                (item.href === "/" ? pathname === "/" : pathname === item.href || pathname.startsWith(`${item.href}/`))
                   ? "bg-brand text-white"
                   : "text-muted-text hover:bg-paper hover:text-ink"
               }`}
@@ -87,9 +88,9 @@ export function SiteHeader() {
               key={item.href}
               href={item.href}
               onClick={() => setOpen(false)}
-              aria-current={pathname === item.href ? "page" : undefined}
+              aria-current={item.href === "/" ? (pathname === "/" ? "page" : undefined) : pathname === item.href || pathname.startsWith(`${item.href}/`) ? "page" : undefined}
               className={`block rounded-md px-3 py-2.5 text-sm font-medium ${
-                pathname === item.href ? "bg-brand text-white" : "text-ink"
+                (item.href === "/" ? pathname === "/" : pathname === item.href || pathname.startsWith(`${item.href}/`)) ? "bg-brand text-white" : "text-ink"
               }`}
             >
               {item.label}

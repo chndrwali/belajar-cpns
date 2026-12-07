@@ -6,6 +6,7 @@ import { MATERIALS } from "@/lib/cpns/materials";
 import { CHECKLIST_ITEMS } from "@/lib/cpns/checklist";
 import { PASSING_GRADE, type TryoutResult } from "@/lib/cpns/types";
 import { getTryout, passingGradeFor } from "@/lib/cpns/tryouts";
+import { getSkbFormasi } from "@/lib/cpns/skb";
 
 const MATERIAL_SLUGS = MATERIALS.map((m) => m.slug);
 const CHECKLIST_IDS = CHECKLIST_ITEMS.map((i) => i.id);
@@ -184,6 +185,83 @@ export const progressRouter = createTRPCRouter({
         },
       });
       return toTryoutResult(saved);
+    }),
+
+  /** Riwayat latihan SKB user untuk satu formasi, terbaru di akhir. */
+  getSkbHistory: rateLimitedProcedure(RATE_LIMITS.progressGetDashboard.limit)
+    .input(z.object({ formasiSlug: z.string().min(1).max(80) }))
+    .query(async ({ ctx, input }) => {
+      if (!getSkbFormasi(input.formasiSlug)) return [];
+      const rows = await prisma.skbAttempt.findMany({
+        where: { userId: ctx.auth.user.id, formasiSlug: input.formasiSlug },
+        orderBy: { createdAt: "asc" },
+      });
+      return rows.map((r) => {
+        const answers = savedAnswersSchema.safeParse(r.answers);
+        return {
+          id: r.id,
+          formasiSlug: r.formasiSlug,
+          date: r.createdAt.toISOString(),
+          correct: r.correct,
+          totalQuestions: r.totalQuestions,
+          score: r.score,
+          durationSeconds: r.durationSeconds,
+          answers: answers.success ? answers.data : [],
+        };
+      });
+    }),
+
+  saveSkbAttempt: rateLimitedProcedure(RATE_LIMITS.progressSaveTryout.limit)
+    .input(
+      z.object({
+        formasiSlug: z.string().min(1).max(80),
+        durationSeconds: z.number().int().min(0).max(6000),
+        answers: z
+          .array(
+            z.object({
+              index: z.number().int().min(0).max(999),
+              chosen: z.number().int().min(0).max(4),
+            }),
+          )
+          .max(200),
+      }),
+    )
+    .mutation(async ({ ctx, input }) => {
+      const formasi = getSkbFormasi(input.formasiSlug);
+      if (!formasi) throw new Error("Formasi SKB tidak dikenal");
+      // Skor dihitung server dari bank soal, bukan dipercaya dari client.
+      const chosenByIndex = new Map(input.answers.map((a) => [a.index, a.chosen]));
+      let correct = 0;
+      const materialScores: Record<string, { correct: number; total: number }> = {};
+      formasi.questions.forEach((q, i) => {
+        const bucket = (materialScores[q.material] ??= { correct: 0, total: 0 });
+        bucket.total += 1;
+        if (chosenByIndex.get(i) === q.answer) {
+          correct += 1;
+          bucket.correct += 1;
+        }
+      });
+      const saved = await prisma.skbAttempt.create({
+        data: {
+          userId: ctx.auth.user.id,
+          formasiSlug: formasi.slug,
+          correct,
+          totalQuestions: formasi.questions.length,
+          score: correct * 5,
+          durationSeconds: input.durationSeconds,
+          answers: input.answers.filter((a) => a.index < formasi.questions.length),
+          materialScores,
+        },
+      });
+      return {
+        id: saved.id,
+        formasiSlug: saved.formasiSlug,
+        date: saved.createdAt.toISOString(),
+        correct: saved.correct,
+        totalQuestions: saved.totalQuestions,
+        score: saved.score,
+        durationSeconds: saved.durationSeconds,
+      };
     }),
 
   setChecklist: rateLimitedProcedure(RATE_LIMITS.progressToggle.limit)
