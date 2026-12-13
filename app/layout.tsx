@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import { Toaster } from "@/components/ui/sonner";
@@ -8,6 +8,7 @@ import { ourFileRouter } from "@/app/api/uploadthing/core";
 import { TRPCReactProvider } from "@/trpc/client";
 import { ThemeProvider } from "@/components/theme-provider";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import { PwaRegister } from "@/components/pwa-register";
 
 // Font di-vendor lokal (OFL) karena next/font/google gagal fetch dari
 // sandbox ini (downloader-nya tidak lewat proxy egress, curl bisa).
@@ -34,8 +35,25 @@ const jetbrains = localFont({
 
 const SITE_URL = "https://belajar-cpns-eta.vercel.app";
 
+export const viewport: Viewport = {
+  themeColor: "#0F766E",
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  manifest: "/manifest.webmanifest",
+  appleWebApp: {
+    capable: true,
+    title: "Belajar CPNS",
+    statusBarStyle: "default",
+  },
+  icons: {
+    icon: [
+      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
   title: "Belajar CPNS · Materi, Kuis & Tryout SKD TWK/TIU/TKP",
   description:
     "Sistem belajar CPNS: materi SKD TWK/TIU/TKP, kuis per bab, tryout SKD lengkap 110 soal dengan timer, dan checklist administrasi.",
@@ -80,6 +98,7 @@ export default function RootLayout({
                 routerConfig={extractRouterConfig(ourFileRouter)}
               />
               {children}
+              <PwaRegister />
               <Toaster />
             </TooltipProvider>
           </ThemeProvider>

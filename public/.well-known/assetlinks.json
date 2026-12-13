@@ -1,0 +1,1 @@
+[{"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "android_app", "package_name": "app.belajarcpns.twa", "sha256_cert_fingerprints": ["3C:64:F5:1E:D6:05:82:6C:72:21:7D:9A:B6:24:27:F8:E2:D0:D0:EA:73:D2:29:71:75:8E:50:B9:31:4F:23:E8"]}}]
