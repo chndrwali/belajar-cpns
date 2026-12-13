@@ -1,1 +1,8 @@
-[{"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "android_app", "package_name": "app.belajarcpns.twa", "sha256_cert_fingerprints": ["3C:64:F5:1E:D6:05:82:6C:72:21:7D:9A:B6:24:27:F8:E2:D0:D0:EA:73:D2:29:71:75:8E:50:B9:31:4F:23:E8"]}}]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.belajarcpns.twa",
+        "sha256_cert_fingerprints": ["95:45:31:DF:1F:AE:2E:82:B5:D5:8C:80:C5:91:BF:B5:8F:FC:C9:5E:79:55:1C:3E:FF:E6:1E:0C:98:48:3E:4F"]
+      }
+    }]
